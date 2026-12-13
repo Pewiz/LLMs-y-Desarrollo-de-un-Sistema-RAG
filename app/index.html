@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Asistente RAG</title>
+<style>
+  body { font-family: Arial, sans-serif; margin: 30px; background: white; color: black; }
+  input { width: 60%; padding: 5px; }
+  table { border-collapse: collapse; margin-top: 10px; }
+  th, td { border: 1px solid #999; padding: 6px; text-align: left; vertical-align: top; }
+  .citado { background: #d9f2d9; }
+</style>
+</head>
+<body>
+<h1>Asistente RAG sobre SQuAD 2.0</h1>
+<p id="estado"></p>
+
+<form id="formulario">
+  <input id="pregunta" placeholder="What is the Latin name for Black Death?" maxlength="500">
+  <button>Consultar</button>
+</form>
+
+<p><b>Respuesta:</b> <span id="respuesta"></span></p>
+
+<p>Fragmentos recuperados. Los que la respuesta cita aparecen en verde.</p>
+<table>
+  <thead>
+    <tr><th>ID</th><th>Artículo</th><th>Ubicación</th><th>Puntaje</th><th>Texto</th><th>Fuente</th></tr>
+  </thead>
+  <tbody id="fragmentos"></tbody>
+</table>
+
+<script>
+fetch('/estado').then(r => r.json()).then(e => {
+  document.getElementById('estado').textContent =
+    'Modelo: ' + e.modelo + ' | Ollama: ' + (e.ollama ? 'activo' : 'sin conexión') + ' | Índice: ' + (e.indice ? 'creado' : 'no existe');
+});
+
+document.getElementById('formulario').onsubmit = async (evento) => {
+  evento.preventDefault();
+  const respuesta = document.getElementById('respuesta');
+  const tabla = document.getElementById('fragmentos');
+  respuesta.textContent = 'Consultando...';
+  tabla.innerHTML = '';
+
+  const r = await fetch('/consulta', {
+    method: 'POST',
+    headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({pregunta: document.getElementById('pregunta').value}),
+  });
+  const datos = await r.json();
+  if (!r.ok) {
+    // en los errores de validación el detalle viene como lista
+    respuesta.textContent = 'Error ' + r.status + ': ' + (datos.detail[0].msg || datos.detail);
+    return;
+  }
+
+  respuesta.textContent = datos.respuesta;
+  const citados = datos.referencias.map(f => f.id);
+  for (const f of datos.fragmentos) {
+    const fila = tabla.insertRow();
+    if (citados.includes(f.id)) fila.className = 'citado';
+    // textContent muestra el texto tal cual, sin interpretarlo como HTML
+    for (const valor of [f.id, f.titulo, f.ubicacion, f.puntaje, f.texto, f.fuente]) {
+      fila.insertCell().textContent = valor;
+    }
+  }
+};
+</script>
+</body>
+</html>

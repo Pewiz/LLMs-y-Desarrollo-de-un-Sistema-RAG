@@ -1,0 +1,121 @@
+modelo,ejecucion,semilla,pregunta_id,respondible,pregunta,contextos,doc_id,referencias,respuesta,error,fin,t_carga_s,t_inferencia_s,tokens_prompt,tokens_salida
+llama3.2:3b,1,42,P01,True,Pressures greater than what can lead to convulsions?,D01 D09 D03,D01,160 kPa | 160 kPa (about 1.6 atm),Greater than 160 kPa (about 1.6 atm) [D01],,stop,2.8574853,2.21923,574,19
+llama3.2:3b,1,42,P02,True,How much oxygen is found is a liter of fresh water under normal conditions?,D17 D16 D04,D04,6.04 milliliters,6.04 mL [D04],,stop,0.0054111,3.949376,1242,9
+llama3.2:3b,1,42,P03,True,What was Dalton's erroneous formula for water?,D07 D36 D06,D07,HO,HO [D07],,stop,0.0068964,2.118997,736,6
+llama3.2:3b,1,42,P04,True,Who did a pressurized oxygen cabin fire kill?,D03 D02 D08,D08,Apollo 1 crew | the Apollo 1 crew,The Apollo 1 crew. [D08],,stop,0.0056958,1.772373,599,11
+llama3.2:3b,1,42,P05,True,What tribe uses GPS devices to map lands?,D16 D09 D34,D09,Trio | Trio Tribe,NO_ANSWER,,stop,0.0062791,1.945035,679,4
+llama3.2:3b,1,42,P06,True,Who organized the trees of the Amazon into four categories?,D11 D37 D14,D11,Tatiana Kuplich,Tatiana Kuplich organized the trees of the Amazon into four categories. [D11],,stop,0.0112823,1.993388,638,20
+llama3.2:3b,1,42,P07,True,Highways built in the Amazon rainforest were built primarily for what kind of farmers?,D12 D16 D30,D12,soy | soy farmers,NO_ANSWER,,stop,0.0059936,1.604558,604,4
+llama3.2:3b,1,42,P08,True,What is the Dutch word for the Amazon rainforest?,D14 D01 D11,D14,Amazoneregenwoud,Amazoneregenwoud [D14],,stop,0.0056537,1.890952,660,10
+llama3.2:3b,1,42,P09,True,Who wrote about the great pestilence in 1893?,D22 D18 D27,D27,Francis Aidan Gasquet,Francis Aidan Gasquet wrote about the 'Great Pestilence' in 1893. [D27],,stop,0.0063847,1.903845,575,25
+llama3.2:3b,1,42,P10,True,Where did the black death originate?,D07 D22 D28,D28,Central Asia | the arid plains of Central Asia,Arid plains of Central Asia [D28],,stop,0.0058717,1.698038,592,11
+llama3.2:3b,1,42,P11,True,What is the Latin name for Black Death?,D29 D23 D07,D29,atra mors,atra mors [D29],,stop,0.0054987,1.859199,665,8
+llama3.2:3b,1,42,P12,True,How many people died of plague in Paris in 1466?,D03 D32 D30,D32,"40,000",NO_ANSWER,,stop,0.0054818,2.08996,749,4
+llama3.2:3b,1,42,P13,True,What did Paul Baran develop in the late 1950's,D20 D26 D06,D20,Distributed Adaptive Message Block Switching | the concept Distributed Adaptive Message Block Switching,Distributed Adaptive Message Block Switching  [D20],,stop,0.0088377,2.337712,776,13
+llama3.2:3b,1,42,P14,True,what does vBNS stand for,D25 D38 D24,D24,Very high-speed Backbone Network Service | The Very high-speed Backbone Network Service,vBNS stands for Very high-speed Backbone Network Service. [D24],,stop,0.0053967,1.653386,545,17
+llama3.2:3b,1,42,P15,True,What year was North America's first printing press started?,D15 D37 D03,D37,1638,NO_ANSWER,,stop,0.007716,1.580205,551,4
+llama3.2:3b,1,42,P16,True,What is the name of Harvard's basketball facility?,D40 D07 D15,D40,Lavietes Pavilion,Lavietes Pavilion [D40],,stop,0.0058853,1.502271,526,10
+llama3.2:3b,1,42,P17,False,What is Biraben's first name?,D24 D31 D26,D26,,NO_ANSWER,,stop,0.005243,1.959861,711,4
+llama3.2:3b,1,42,P18,False,How much did it cost to build Harvard Stadium?,D38 D23 D14,D38,,NO_ANSWER,,stop,0.0051871,2.095503,763,4
+llama3.2:3b,1,42,P19,False,In what country is PloS Pathogens headquartered?,D05 D31 D40,D31,,NO_ANSWER,,stop,0.0068447,1.598776,604,4
+llama3.2:3b,1,42,P20,False,How much funding did the RAND Corporation receive?,D16 D36 D20,D20,,NO_ANSWER,,stop,0.0053312,1.89007,703,4
+llama3.2:3b,2,43,P01,True,Pressures greater than what can lead to convulsions?,D01 D09 D03,D01,160 kPa | 160 kPa (about 1.6 atm),Greater than 160 kPa (about 1.6 atm),,stop,0.00608,0.227964,574,15
+llama3.2:3b,2,43,P02,True,How much oxygen is found is a liter of fresh water under normal conditions?,D17 D16 D04,D04,6.04 milliliters,6.04 mL/L [D04],,stop,0.0060839,0.158731,1242,10
+llama3.2:3b,2,43,P03,True,What was Dalton's erroneous formula for water?,D07 D36 D06,D07,HO,HO [D07],,stop,0.006182,0.10669,736,6
+llama3.2:3b,2,43,P04,True,Who did a pressurized oxygen cabin fire kill?,D03 D02 D08,D08,Apollo 1 crew | the Apollo 1 crew,The Apollo 1 crew. [D08],,stop,0.0076885,0.194449,599,11
+llama3.2:3b,2,43,P05,True,What tribe uses GPS devices to map lands?,D16 D09 D34,D09,Trio | Trio Tribe,NO_ANSWER,,stop,0.0091925,0.06746,679,4
+llama3.2:3b,2,43,P06,True,Who organized the trees of the Amazon into four categories?,D11 D37 D14,D11,Tatiana Kuplich,Tatiana Kuplich organized the trees of the Amazon into four categories. [D11],,stop,0.006932,0.33633,638,20
+llama3.2:3b,2,43,P07,True,Highways built in the Amazon rainforest were built primarily for what kind of farmers?,D12 D16 D30,D12,soy | soy farmers,NO_ANSWER,,stop,0.0095862,0.066496,604,4
+llama3.2:3b,2,43,P08,True,What is the Dutch word for the Amazon rainforest?,D14 D01 D11,D14,Amazoneregenwoud,Amazoneregenwoud [D14],,stop,0.0109575,0.164999,660,10
+llama3.2:3b,2,43,P09,True,Who wrote about the great pestilence in 1893?,D22 D18 D27,D27,Francis Aidan Gasquet,Francis Aidan Gasquet wrote about the 'Great Pestilence' in 1893. [D27],,stop,0.008563,0.415986999,575,25
+llama3.2:3b,2,43,P10,True,Where did the black death originate?,D07 D22 D28,D28,Central Asia | the arid plains of Central Asia,Arid plains of Central Asia [D28],,stop,0.0112786,0.174902,592,11
+llama3.2:3b,2,43,P11,True,What is the Latin name for Black Death?,D29 D23 D07,D29,atra mors,atra mors [D29],,stop,0.007471,0.140945,665,8
+llama3.2:3b,2,43,P12,True,How many people died of plague in Paris in 1466?,D03 D32 D30,D32,"40,000",NO_ANSWER,,stop,0.0082267,0.064605,749,4
+llama3.2:3b,2,43,P13,True,What did Paul Baran develop in the late 1950's,D20 D26 D06,D20,Distributed Adaptive Message Block Switching | the concept Distributed Adaptive Message Block Switching,developed the concept Distributed Adaptive Message Block Switching  [D20],,stop,0.0063681,0.248903,776,16
+llama3.2:3b,2,43,P14,True,what does vBNS stand for,D25 D38 D24,D24,Very high-speed Backbone Network Service | The Very high-speed Backbone Network Service,vBNS stands for Very high-speed Backbone Network Service. [D24],,stop,0.007574,0.26816,545,17
+llama3.2:3b,2,43,P15,True,What year was North America's first printing press started?,D15 D37 D03,D37,1638,NO_ANSWER,,stop,0.0067326,0.064076999,551,4
+llama3.2:3b,2,43,P16,True,What is the name of Harvard's basketball facility?,D40 D07 D15,D40,Lavietes Pavilion,Lavietes Pavilion [D40],,stop,0.0062376,0.153988,526,10
+llama3.2:3b,2,43,P17,False,What is Biraben's first name?,D24 D31 D26,D26,,NO_ANSWER,,stop,0.0059817,0.060659,711,4
+llama3.2:3b,2,43,P18,False,How much did it cost to build Harvard Stadium?,D38 D23 D14,D38,,NO_ANSWER,,stop,0.0074465,0.06252,763,4
+llama3.2:3b,2,43,P19,False,In what country is PloS Pathogens headquartered?,D05 D31 D40,D31,,NO_ANSWER,,stop,0.0062727,0.064038,604,4
+llama3.2:3b,2,43,P20,False,How much funding did the RAND Corporation receive?,D16 D36 D20,D20,,NO_ANSWER,,stop,0.0063164,0.062075,703,4
+gemma3:1b,1,42,P01,True,Pressures greater than what can lead to convulsions?,D01 D09 D03,D01,160 kPa | 160 kPa (about 1.6 atm),Prolonged breathing of an air mixture with an O 2 partial pressure more than 60 kPa may lead to convulsions.,,stop,5.7743505,1.145578,560,27
+gemma3:1b,1,42,P02,True,How much oxygen is found is a liter of fresh water under normal conditions?,D17 D16 D04,D04,6.04 milliliters,"1912 [D17] Both X.25 and Frame Relay provide connection-oriented operations. But X.25 does it at the network layer of the OSI Model. Frame Relay does it at level two, the data link layer. Another major difference between X.25 and Frame Relay is that X.25 requires a handshake between the communicating parties before any user packets are transmitted. Frame Relay does not define any such handshakes. X.25 does not define any operations inside the packet network. It only operates at the user-network-interface (UNI). Thus, the network provider is free to",,length,0.0058837,2.230075,1267,128
+gemma3:1b,1,42,P03,True,What was Dalton's erroneous formula for water?,D07 D36 D06,D07,HO,Dalton’s formula was: HO,,stop,0.0049027,0.686759,749,9
+gemma3:1b,1,42,P04,True,Who did a pressurized oxygen cabin fire kill?,D03 D02 D08,D08,Apollo 1 crew | the Apollo 1 crew,NO_ANSWER,,stop,0.0054724,0.515446,580,4
+gemma3:1b,1,42,P05,True,What tribe uses GPS devices to map lands?,D16 D09 D34,D09,Trio | Trio Tribe,Uses GPS devices to map lands.,,stop,0.0055535,0.62094,680,8
+gemma3:1b,1,42,P06,True,Who organized the trees of the Amazon into four categories?,D11 D37 D14,D11,Tatiana Kuplich,Tatiana Kuplich organized the trees of the Amazon into four categories.,,stop,0.0056872,0.67518,663,16
+gemma3:1b,1,42,P07,True,Highways built in the Amazon rainforest were built primarily for what kind of farmers?,D12 D16 D30,D12,soy | soy farmers,The documents do not contain the answer.,,stop,0.0050486,0.587530999,628,9
+gemma3:1b,1,42,P08,True,What is the Dutch word for the Amazon rainforest?,D14 D01 D11,D14,Amazoneregenwoud,Amazonian,,stop,0.0052017,0.564674,671,3
+gemma3:1b,1,42,P09,True,Who wrote about the great pestilence in 1893?,D22 D18 D27,D27,Francis Aidan Gasquet,Gasquet wrote about the “Great Pestilence” in 1893.,,stop,0.0057896,0.63723,594,19
+gemma3:1b,1,42,P10,True,Where did the black death originate?,D07 D22 D28,D28,Central Asia | the arid plains of Central Asia,The Black Death originated in Central Asia.,,stop,0.0050981,0.561425,621,9
+gemma3:1b,1,42,P11,True,What is the Latin name for Black Death?,D29 D23 D07,D29,atra mors,The Latin name for the Black Death is NO_ANSWER,,stop,0.005462,0.65618,696,12
+gemma3:1b,1,42,P12,True,How many people died of plague in Paris in 1466?,D03 D32 D30,D32,"40,000","40,000",,stop,0.0056699,0.712749,806,7
+gemma3:1b,1,42,P13,True,What did Paul Baran develop in the late 1950's,D20 D26 D06,D20,Distributed Adaptive Message Block Switching | the concept Distributed Adaptive Message Block Switching,Paul Baran developed the concept of Distributed Adaptive Message Block Switching.,,stop,0.005064,0.790766,842,13
+gemma3:1b,1,42,P14,True,what does vBNS stand for,D25 D38 D24,D24,Very high-speed Backbone Network Service | The Very high-speed Backbone Network Service,vBNS: High-speed interconnection network,,stop,0.0050166,0.532195,576,10
+gemma3:1b,1,42,P15,True,What year was North America's first printing press started?,D15 D37 D03,D37,1638,1638 [D37],,stop,0.0048552,0.529565,550,10
+gemma3:1b,1,42,P16,True,What is the name of Harvard's basketball facility?,D40 D07 D15,D40,Lavietes Pavilion,Harvard basketball facility: [D40],,stop,0.0052081,0.530507,537,10
+gemma3:1b,1,42,P17,False,What is Biraben's first name?,D24 D31 D26,D26,,Biraben’s first name is not mentioned in the documents.,,stop,0.0052562,0.774101,791,14
+gemma3:1b,1,42,P18,False,How much did it cost to build Harvard Stadium?,D38 D23 D14,D38,,37.6 billion [D38],,stop,0.0052511,0.746307,797,11
+gemma3:1b,1,42,P19,False,In what country is PloS Pathogens headquartered?,D05 D31 D40,D31,,NO_ANSWER,,stop,0.0054931,0.509479,603,4
+gemma3:1b,1,42,P20,False,How much funding did the RAND Corporation receive?,D16 D36 D20,D20,,The RAND Corporation received significant funding.,,stop,0.0066718,0.621574,700,8
+gemma3:1b,2,43,P01,True,Pressures greater than what can lead to convulsions?,D01 D09 D03,D01,160 kPa | 160 kPa (about 1.6 atm),Prolonged breathing of an air mixture with an O 2 partial pressure more than 60 kPa may lead to convulsions.,,stop,0.0053362,0.262102,560,27
+gemma3:1b,2,43,P02,True,How much oxygen is found is a liter of fresh water under normal conditions?,D17 D16 D04,D04,6.04 milliliters,"1912 [D17] Both X.25 and Frame Relay provide connection-oriented operations. But X.25 does it at the network layer of the OSI Model. Frame Relay does it at level two, the data link layer. Another major difference between X.25 and Frame Relay is that X.25 requires a handshake between the communicating parties before any user packets are transmitted. Frame Relay does not define any such handshakes. X.25 does not define any operations inside the packet network. It only operates at the user-network-interface (UNI). Thus, the network provider is free to",,length,0.0052714,1.126387,1267,128
+gemma3:1b,2,43,P03,True,What was Dalton's erroneous formula for water?,D07 D36 D06,D07,HO,Dalton’s formula was: HO,,stop,0.0052143,0.102744,749,9
+gemma3:1b,2,43,P04,True,Who did a pressurized oxygen cabin fire kill?,D03 D02 D08,D08,Apollo 1 crew | the Apollo 1 crew,NO_ANSWER,,stop,0.0052181,0.071007,580,4
+gemma3:1b,2,43,P05,True,What tribe uses GPS devices to map lands?,D16 D09 D34,D09,Trio | Trio Tribe,Uses GPS devices to map lands.,,stop,0.0053426,0.092545,680,8
+gemma3:1b,2,43,P06,True,Who organized the trees of the Amazon into four categories?,D11 D37 D14,D11,Tatiana Kuplich,Tatiana Kuplich organized the trees of the Amazon into four categories.,,stop,0.0058565,0.160177,663,16
+gemma3:1b,2,43,P07,True,Highways built in the Amazon rainforest were built primarily for what kind of farmers?,D12 D16 D30,D12,soy | soy farmers,The documents do not contain the answer.,,stop,0.0051655,0.100344,628,9
+gemma3:1b,2,43,P08,True,What is the Dutch word for the Amazon rainforest?,D14 D01 D11,D14,Amazoneregenwoud,Amazonian,,stop,0.0052894,0.049386,671,3
+gemma3:1b,2,43,P09,True,Who wrote about the great pestilence in 1893?,D22 D18 D27,D27,Francis Aidan Gasquet,Gasquet wrote about the “Great Pestilence” in 1893.,,stop,0.0052252,0.186516,594,19
+gemma3:1b,2,43,P10,True,Where did the black death originate?,D07 D22 D28,D28,Central Asia | the arid plains of Central Asia,The Black Death originated in Central Asia.,,stop,0.0054221,0.101084,621,9
+gemma3:1b,2,43,P11,True,What is the Latin name for Black Death?,D29 D23 D07,D29,atra mors,The Latin name for Black Death is NO_ANSWER,,stop,0.0052218,0.116784,696,11
+gemma3:1b,2,43,P12,True,How many people died of plague in Paris in 1466?,D03 D32 D30,D32,"40,000","40,000",,stop,0.0050429,0.091294,806,7
+gemma3:1b,2,43,P13,True,What did Paul Baran develop in the late 1950's,D20 D26 D06,D20,Distributed Adaptive Message Block Switching | the concept Distributed Adaptive Message Block Switching,Paul Baran developed the concept of Distributed Adaptive Message Block Switching.,,stop,0.0051818,0.134964,842,13
+gemma3:1b,2,43,P14,True,what does vBNS stand for,D25 D38 D24,D24,Very high-speed Backbone Network Service | The Very high-speed Backbone Network Service,vBNS: High-speed interconnection network,,stop,0.0051452,0.111297,576,10
+gemma3:1b,2,43,P15,True,What year was North America's first printing press started?,D15 D37 D03,D37,1638,Harvard College was established in 1636,,stop,0.0052035,0.131209,550,11
+gemma3:1b,2,43,P16,True,What is the name of Harvard's basketball facility?,D40 D07 D15,D40,Lavietes Pavilion,Harvard basketball facility: [D40],,stop,0.0054236,0.109524,537,10
+gemma3:1b,2,43,P17,False,What is Biraben's first name?,D24 D31 D26,D26,,Biraben’s first name is not mentioned in the documents.,,stop,0.0057414,0.145889,791,14
+gemma3:1b,2,43,P18,False,How much did it cost to build Harvard Stadium?,D38 D23 D14,D38,,NO_ANSWER,,stop,0.0061651,0.058829,797,4
+gemma3:1b,2,43,P19,False,In what country is PloS Pathogens headquartered?,D05 D31 D40,D31,,NO_ANSWER,,stop,0.0050486,0.060113,603,4
+gemma3:1b,2,43,P20,False,How much funding did the RAND Corporation receive?,D16 D36 D20,D20,,The RAND Corporation received significant funding.,,stop,0.0055829,0.093185,700,8
+phi4-mini,1,42,P01,True,Pressures greater than what can lead to convulsions?,D01 D09 D03,D01,160 kPa | 160 kPa (about 1.6 atm),160 kPa [D01],,stop,9.7460895,2.218401,543,8
+phi4-mini,1,42,P02,True,How much oxygen is found is a liter of fresh water under normal conditions?,D17 D16 D04,D04,6.04 milliliters,6.04 mL/L [D04],,stop,0.0061406,4.292613,1211,11
+phi4-mini,1,42,P03,True,What was Dalton's erroneous formula for water?,D07 D36 D06,D07,HO,NO_ANSWER,,stop,0.0052986,2.281799,706,4
+phi4-mini,1,42,P04,True,Who did a pressurized oxygen cabin fire kill?,D03 D02 D08,D08,Apollo 1 crew | the Apollo 1 crew,Apollo 1 crew [D08],,stop,0.0052441,1.907374,564,9
+phi4-mini,1,42,P05,True,What tribe uses GPS devices to map lands?,D16 D09 D34,D09,Trio | Trio Tribe,Trio Tribe [D09],,stop,0.0057038,2.135837,654,8
+phi4-mini,1,42,P06,True,Who organized the trees of the Amazon into four categories?,D11 D37 D14,D11,Tatiana Kuplich,Tatiana Kuplich organized the trees of the Amazon into four categories. [D11],,stop,0.0058622,2.16815,605,19
+phi4-mini,1,42,P07,True,Highways built in the Amazon rainforest were built primarily for what kind of farmers?,D12 D16 D30,D12,soy | soy farmers,Soy farmers [D12],,stop,0.0056553,1.887734,577,7
+phi4-mini,1,42,P08,True,What is the Dutch word for the Amazon rainforest?,D14 D01 D11,D14,Amazoneregenwoud,Amazoneregenwoud [D14],,stop,0.005862,2.07013,623,10
+phi4-mini,1,42,P09,True,Who wrote about the great pestilence in 1893?,D22 D18 D27,D27,Francis Aidan Gasquet,Francis Aidan Gasquet wrote about the 'Great Pestilence' in 1893 [D27].,,stop,0.007173,2.190283,554,24
+phi4-mini,1,42,P10,True,Where did the black death originate?,D07 D22 D28,D28,Central Asia | the arid plains of Central Asia,The Black Death originated in the arid plains of Central Asia [D28].,,stop,0.0053124,2.069588,568,17
+phi4-mini,1,42,P11,True,What is the Latin name for Black Death?,D29 D23 D07,D29,atra mors,NO_ANSWER,,stop,0.0053554,2.019642,634,4
+phi4-mini,1,42,P12,True,How many people died of plague in Paris in 1466?,D03 D32 D30,D32,"40,000","40,000 people died of the plague in Paris in 1466. [D32]",,stop,0.0054085,2.695488,722,20
+phi4-mini,1,42,P13,True,What did Paul Baran develop in the late 1950's,D20 D26 D06,D20,Distributed Adaptive Message Block Switching | the concept Distributed Adaptive Message Block Switching,Ozone is a very reactive allotrope of oxygen that is damaging to lung tissue. NO_ANSWER [D06],,stop,0.0053392,2.804756,745,25
+phi4-mini,1,42,P14,True,what does vBNS stand for,D25 D38 D24,D24,Very high-speed Backbone Network Service | The Very high-speed Backbone Network Service,vBNS stands for Very high-speed Backbone Network Service [D25].,,stop,0.0099709,1.939632,523,16
+phi4-mini,1,42,P15,True,What year was North America's first printing press started?,D15 D37 D03,D37,1638,1638 [D37],,stop,0.005889,1.694081,520,7
+phi4-mini,1,42,P16,True,What is the name of Harvard's basketball facility?,D40 D07 D15,D40,Lavietes Pavilion,Lavietes Pavilion [D40],,stop,0.0053046,1.646682,499,9
+phi4-mini,1,42,P17,False,What is Biraben's first name?,D24 D31 D26,D26,,Biraben [D26],,stop,0.0060433,2.238578,688,7
+phi4-mini,1,42,P18,False,How much did it cost to build Harvard Stadium?,D38 D23 D14,D38,,NO_ANSWER,,stop,0.0057108,2.400311,726,4
+phi4-mini,1,42,P19,False,In what country is PloS Pathogens headquartered?,D05 D31 D40,D31,,United States [D40],,stop,0.0058339,1.886458,577,7
+phi4-mini,1,42,P20,False,How much funding did the RAND Corporation receive?,D16 D36 D20,D20,,NO_ANSWER,,stop,0.0056017,2.177913999,675,4
+phi4-mini,2,43,P01,True,Pressures greater than what can lead to convulsions?,D01 D09 D03,D01,160 kPa | 160 kPa (about 1.6 atm),160 kPa [D01],,stop,0.0061009,0.146213,543,8
+phi4-mini,2,43,P02,True,How much oxygen is found is a liter of fresh water under normal conditions?,D17 D16 D04,D04,6.04 milliliters,NO_ANSWER,,stop,0.0054237,0.077127,1211,4
+phi4-mini,2,43,P03,True,What was Dalton's erroneous formula for water?,D07 D36 D06,D07,HO,NO_ANSWER,,stop,0.0053376,0.075008,706,4
+phi4-mini,2,43,P04,True,Who did a pressurized oxygen cabin fire kill?,D03 D02 D08,D08,Apollo 1 crew | the Apollo 1 crew,Apollo 1 crew [D08],,stop,0.0052172,0.166291,564,9
+phi4-mini,2,43,P05,True,What tribe uses GPS devices to map lands?,D16 D09 D34,D09,Trio | Trio Tribe,Trio Tribe [D09],,stop,0.0048092,0.147387,654,8
+phi4-mini,2,43,P06,True,Who organized the trees of the Amazon into four categories?,D11 D37 D14,D11,Tatiana Kuplich,"Tatian Kuplich organized the trees of the Amazon into four categories: (1) mature forest, (2) regenerating forest [less than three years], (3) regenerating forest [between three and five years of regrowth], and (4) regenerating forest [eleven to eighteen years of continued development]. [D11]",,stop,0.0049777,1.277419,605,70
+phi4-mini,2,43,P07,True,Highways built in the Amazon rainforest were built primarily for what kind of farmers?,D12 D16 D30,D12,soy | soy farmers,Soy farmers [D12],,stop,0.0051202,0.128387,577,7
+phi4-mini,2,43,P08,True,What is the Dutch word for the Amazon rainforest?,D14 D01 D11,D14,Amazoneregenwoud,Amazoneregenwoud [D14],,stop,0.0061925,0.183142,623,10
+phi4-mini,2,43,P09,True,Who wrote about the great pestilence in 1893?,D22 D18 D27,D27,Francis Aidan Gasquet,Francis Aidan Gasquet wrote about the 'Great Pestilence' in 1893 [D27].,,stop,0.0060273,0.438227,554,24
+phi4-mini,2,43,P10,True,Where did the black death originate?,D07 D22 D28,D28,Central Asia | the arid plains of Central Asia,The Black Death originated in the arid plains of Central Asia. [D28],,stop,0.0058817,0.329473,568,18
+phi4-mini,2,43,P11,True,What is the Latin name for Black Death?,D29 D23 D07,D29,atra mors,NO_ANSWER,,stop,0.0057367,0.073415,634,4
+phi4-mini,2,43,P12,True,How many people died of plague in Paris in 1466?,D03 D32 D30,D32,"40,000","40,000 people died of the plague in Paris in 1466 [D32]",,stop,0.0057961,0.346904,722,19
+phi4-mini,2,43,P13,True,What did Paul Baran develop in the late 1950's,D20 D26 D06,D20,Distributed Adaptive Message Block Switching | the concept Distributed Adaptive Message Block Switching,Ozone [D06],,stop,0.005211,0.128518,745,7
+phi4-mini,2,43,P14,True,what does vBNS stand for,D25 D38 D24,D24,Very high-speed Backbone Network Service | The Very high-speed Backbone Network Service,vBNS stands for Very high-speed Backbone Network Service [D25],,stop,0.0056061,0.291891,523,16
+phi4-mini,2,43,P15,True,What year was North America's first printing press started?,D15 D37 D03,D37,1638,1638 [D37],,stop,0.0050133,0.128429,520,7
+phi4-mini,2,43,P16,True,What is the name of Harvard's basketball facility?,D40 D07 D15,D40,Lavietes Pavilion,Lavietes Pavilion [D40],,stop,0.0052708,0.162352,499,9
+phi4-mini,2,43,P17,False,What is Biraben's first name?,D24 D31 D26,D26,,Biraben [D26],,stop,0.0050503,0.130752,688,7
+phi4-mini,2,43,P18,False,How much did it cost to build Harvard Stadium?,D38 D23 D14,D38,,NO_ANSWER,,stop,0.0053091,0.073493,726,4
+phi4-mini,2,43,P19,False,In what country is PloS Pathogens headquartered?,D05 D31 D40,D31,,United States [D40],,stop,0.0049993,0.129934,577,7
+phi4-mini,2,43,P20,False,How much funding did the RAND Corporation receive?,D16 D36 D20,D20,,NO_ANSWER,,stop,0.0149594,0.074331,675,4

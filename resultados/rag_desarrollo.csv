@@ -1,0 +1,41 @@
+sistema,pregunta_id,respondible,pregunta,referencia,recuperados,respuesta,respuesta_modelo,latencia_s,abstiene,em,f1,respaldada
+RAG léxica,P01,True,Pressures greater than what can lead to convulsions?,160 kPa,D01-F1 D01-F2,Greater than 160 kPa (about 1.6 atm) [D01-F1],Greater than 160 kPa (about 1.6 atm) [D01-F1],1.3416345000005094,False,0.0,0.8333333333333333,True
+RAG léxica,P02,True,How much oxygen is found is a liter of fresh water under normal conditions?,6.04 milliliters,D04-F2 D02-F1 D03-F1,6.04 mL·L−1 [D04-F2],6.04 mL·L−1 [D04-F2],1.4254036999991513,False,0.0,0.5,True
+RAG léxica,P03,True,What was Dalton's erroneous formula for water?,HO,D07-F1 D07-F2 D02-F1,HO [D07-F1],HO [D07-F1],1.2821999000007054,False,1.0,1.0,True
+RAG léxica,P04,True,Who did a pressurized oxygen cabin fire kill?,Apollo 1 crew,D08-F1 D08-F2 D01-F1,The Apollo 1 crew. [D08-F1],The Apollo 1 crew. [D08-F1],1.1952401000016835,False,1.0,1.0,True
+RAG léxica,P05,True,What tribe uses GPS devices to map lands?,Trio,D09-F1 D03-F1 D03-F2,NO_ANSWER,NO_ANSWER,1.1593007000010402,True,0.0,0.0,False
+RAG léxica,P06,True,Who organized the trees of the Amazon into four categories?,Tatiana Kuplich,D11-F1 D11-F2 D14-F2,Tatiana Kuplich organized the trees of the Amazon into four categories. [D11-F1],Tatiana Kuplich organized the trees of the Amazon into four categories. [D11-F1],1.3964080000005197,False,0.0,0.3636363636363636,True
+RAG léxica,P07,True,Highways built in the Amazon rainforest were built primarily for what kind of farmers?,soy,D12-F1 D09-F1 D09-F2,to justify many of the controversial transportation projects that are currently developing in the Amazon. [D12-F1],to justify many of the controversial transportation projects that are currently developing in the Amazon. [D12-F1],1.2198458000020764,False,0.0,0.0,True
+RAG léxica,P08,True,What is the Dutch word for the Amazon rainforest?,Amazoneregenwoud,D14-F1 D09-F1 D09-F2,Amazoneregenwoud [D14-F1],Amazoneregenwoud [D14-F1],1.1723080000010668,False,1.0,1.0,True
+RAG léxica,P09,True,Who wrote about the great pestilence in 1893?,Francis Aidan Gasquet,D27-F1 D01-F1 D04-F1,NO_ANSWER,NO_ANSWER,1.1980551000015112,True,0.0,0.0,False
+RAG léxica,P10,True,Where did the black death originate?,Central Asia,D25-F1 D25-F2 D26-F1,China [D25-F1],China [D25-F1],1.2436860000016168,False,0.0,0.0,False
+RAG léxica,P11,True,What is the Latin name for Black Death?,atra mors,D29-F1 D29-F2 D25-F1,atra mors [D29-F1],atra mors [D29-F1],1.0329785000030824,False,1.0,1.0,True
+RAG léxica,P12,True,How many people died of plague in Paris in 1466?,"40,000",D32-F1 D26-F2 D32-F2,NO_ANSWER,NO_ANSWER,1.1927566999984265,True,0.0,0.0,False
+RAG léxica,P13,True,What did Paul Baran develop in the late 1950's,Distributed Adaptive Message Block Switching,D20-F1 D21-F1 D32-F2,Distributed Adaptive Message Block Switching [D20-F1],Distributed Adaptive Message Block Switching [D20-F1],1.536208000001352,False,1.0,1.0,True
+RAG léxica,P14,True,what does vBNS stand for,Very high-speed Backbone Network Service,D24-F1 D24-F2,NO_ANSWER,Very High Speed Backbone Network Service (vBNS),0.9470600999993621,True,0.0,0.0,False
+RAG léxica,P15,True,What year was North America's first printing press started?,1638,D37-F1 D21-F1 D12-F1,NO_ANSWER,NO_ANSWER,1.2015366999985417,True,0.0,0.0,False
+RAG léxica,P16,True,What is the name of Harvard's basketball facility?,Lavietes Pavilion,D40-F1 D40-F2 D33-F1,Lavietes Pavilion [D40-F1],Lavietes Pavilion [D40-F1],1.1774757000021054,False,1.0,1.0,True
+RAG léxica,P17,False,What is Biraben's first name?,NO_ANSWER,D21-F1 D23-F1 D24-F2,NO_ANSWER,NO_ANSWER,1.2149475000005623,True,0.0,0.0,False
+RAG léxica,P18,False,How much did it cost to build Harvard Stadium?,NO_ANSWER,D35-F2 D35-F3 D38-F1,NO_ANSWER,NO_ANSWER,1.218347600002744,True,0.0,0.0,False
+RAG léxica,P19,False,In what country is PloS Pathogens headquartered?,NO_ANSWER,D31-F1 D32-F1 D35-F1,NO_ANSWER,NO_ANSWER,1.2450343999989855,True,0.0,0.0,False
+RAG léxica,P20,False,How much funding did the RAND Corporation receive?,NO_ANSWER,D20-F1 D19-F1 D23-F1,NO_ANSWER,NO_ANSWER,1.2092895999994653,True,0.0,0.0,False
+RAG densa,P01,True,Pressures greater than what can lead to convulsions?,160 kPa,D01-F2 D01-F1 D06-F3,160 kPa [D01-F1],160 kPa [D01-F1],1.2007206000016595,False,1.0,1.0,True
+RAG densa,P02,True,How much oxygen is found is a liter of fresh water under normal conditions?,6.04 milliliters,D04-F2 D04-F1 D07-F2,6.04 mL [D04-F2],6.04 mL [D04-F2],0.8995243999997911,False,0.0,0.5,True
+RAG densa,P03,True,What was Dalton's erroneous formula for water?,HO,D07-F1 D07-F2 D04-F1,HO [D07-F1],HO [D07-F1],0.660298499999044,False,1.0,1.0,True
+RAG densa,P04,True,Who did a pressurized oxygen cabin fire kill?,Apollo 1 crew,D08-F1 D01-F1 D01-F2,The Apollo 1 crew. [D08-F1],The Apollo 1 crew. [D08-F1],1.3017441999982111,False,1.0,1.0,True
+RAG densa,P05,True,What tribe uses GPS devices to map lands?,Trio,D09-F1 D09-F2 D15-F1,Trio Tribe [D09-F1],Trio Tribe [D09-F1],0.7405582999999751,False,1.0,1.0,True
+RAG densa,P06,True,Who organized the trees of the Amazon into four categories?,Tatiana Kuplich,D11-F1 D14-F3 D11-F2,Tatiana Kuplich [D11-F1],Tatiana Kuplich [D11-F1],0.6396945000014966,False,1.0,1.0,True
+RAG densa,P07,True,Highways built in the Amazon rainforest were built primarily for what kind of farmers?,soy,D12-F1 D09-F1 D12-F2,NO_ANSWER,NO_ANSWER,0.37077789999966626,True,0.0,0.0,False
+RAG densa,P08,True,What is the Dutch word for the Amazon rainforest?,Amazoneregenwoud,D14-F1 D14-F3 D09-F1,Amazoneregenwoud [D14-F1],Amazoneregenwoud [D14-F1],1.2771149999971385,False,1.0,1.0,True
+RAG densa,P09,True,Who wrote about the great pestilence in 1893?,Francis Aidan Gasquet,D27-F1 D30-F1 D31-F1,"Francis Aidan Gasquet wrote about the 'Great Pestilence' in 1893 and suggested that ""it would appear to be some form of the ordinary Eastern or bubonic plague"". [D27-F1]","Francis Aidan Gasquet wrote about the 'Great Pestilence' in 1893 and suggested that ""it would appear to be some form of the ordinary Eastern or bubonic plague"". [D27-F1]",1.5512702999985777,False,0.0,0.21428571428571425,True
+RAG densa,P10,True,Where did the black death originate?,Central Asia,D28-F1 D29-F1 D31-F2,Central Asia [D28-F1],Central Asia [D28-F1],1.260332699999708,False,1.0,1.0,True
+RAG densa,P11,True,What is the Latin name for Black Death?,atra mors,D29-F1 D29-F2 D28-F1,atra mors [D29-F1],atra mors [D29-F1],1.1525742000012542,False,1.0,1.0,True
+RAG densa,P12,True,How many people died of plague in Paris in 1466?,"40,000",D32-F1 D28-F2 D32-F2,"40,000 [D32-F1]","40,000 [D32-F1]",1.0600610000001325,False,1.0,1.0,True
+RAG densa,P13,True,What did Paul Baran develop in the late 1950's,Distributed Adaptive Message Block Switching,D20-F1 D20-F2 D18-F1,Distributed Adaptive Message Block Switching [D20-F1],Distributed Adaptive Message Block Switching [D20-F1],1.0507848000015656,False,1.0,1.0,True
+RAG densa,P14,True,what does vBNS stand for,Very high-speed Backbone Network Service,D24-F1 D24-F2 D20-F2,NO_ANSWER,Very high-speed Backbone Network Service (vBNS),0.6338799000004656,True,0.0,0.0,False
+RAG densa,P15,True,What year was North America's first printing press started?,1638,D37-F1 D29-F1 D29-F2,NO_ANSWER,NO_ANSWER,0.8160931000020355,True,0.0,0.0,False
+RAG densa,P16,True,What is the name of Harvard's basketball facility?,Lavietes Pavilion,D40-F1 D40-F2 D38-F1,Lavietes Pavilion [D40-F1],Lavietes Pavilion [D40-F1],0.6265880000028119,False,1.0,1.0,True
+RAG densa,P17,False,What is Biraben's first name?,NO_ANSWER,D30-F2 D29-F1 D20-F1,NO_ANSWER,NO_ANSWER,1.1829103999989456,True,0.0,0.0,False
+RAG densa,P18,False,How much did it cost to build Harvard Stadium?,NO_ANSWER,D38-F2 D37-F2 D38-F1,NO_ANSWER,NO_ANSWER,0.8527215000030992,True,0.0,0.0,False
+RAG densa,P19,False,In what country is PloS Pathogens headquartered?,NO_ANSWER,D31-F1 D28-F1 D32-F3,Norway [D32-F3],Norway [D32-F3],0.8332697000005282,False,0.0,0.0,False
+RAG densa,P20,False,How much funding did the RAND Corporation receive?,NO_ANSWER,D37-F2 D23-F1 D38-F2,NO_ANSWER,NO_ANSWER,0.7791612999972131,True,0.0,0.0,False

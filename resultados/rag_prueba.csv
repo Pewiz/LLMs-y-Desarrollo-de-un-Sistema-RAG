@@ -1,0 +1,41 @@
+sistema,pregunta_id,respondible,pregunta,referencia,recuperados,respuesta,respuesta_modelo,latencia_s,abstiene,em,f1,respaldada
+Sin documentos,P21,True,To what can the use of prolonged breathing of oxygen at 60 kPa lead?,pulmonary fibrosis,,Increased oxygen saturation in the blood.,Increased oxygen saturation in the blood.,0.22801029999754974,False,0.0,0.0,False
+Sin documentos,P22,True,How much more oxygen dissolves at 0 degrees C than at 20 degrees C?,twice,,About 60% more.,About 60% more.,0.1818292999996629,False,0.0,0.4,False
+Sin documentos,P23,True,What theory was arrived at in 1811 that presented the assumption of diatomic molecules?,Avogadro's law,,Gay-Lussac's Law.,Gay-Lussac's Law.,0.19363739999971585,False,0.0,0.5,False
+Sin documentos,P24,True,What will concentrated oxygen greatly speed up?,combustion,,Cellular respiration.,Cellular respiration.,0.14208990000042832,False,0.0,0.0,False
+Sin documentos,P25,True,Tribal members living in the rainforests of what region are using Google Earth?,southern Suriname,,Amazon Rainforest.,Amazon Rainforest.,0.15149300000121002,False,0.0,0.0,False
+Sin documentos,P26,True,What type of radar was used to classify trees into four categories?,Synthetic aperture,,NO_ANSWER,NO_ANSWER,0.13543289999870467,True,0.0,0.0,False
+Sin documentos,P27,True,The rate of clearing of forest from 2000 to 2005 was how many square miles per year?,"8,646",,NO_ANSWER,NO_ANSWER,0.15842070000144304,True,0.0,0.0,False
+Sin documentos,P28,True,How many species of trees can be found in the Amazon rainforest?,"16,000",,"Estimates range from 40,000 to 100,000 species.","Estimates range from 40,000 to 100,000 species.",0.32381940000050236,False,0.0,0.0,False
+Sin documentos,P29,True,When did the second edition of Gasquet's book come out?,1908,,NO_ANSWER,NO_ANSWER,0.13540990000183228,True,0.0,0.0,False
+Sin documentos,P30,True,When did the world's population finally recover from the black death?,17th century,,NO_ANSWER,NO_ANSWER,0.11568959999931394,True,0.0,0.0,False
+Sin documentos,P31,True,Who allegedly coined the name Black Death?,J.I. Pontanus,,"The name ""Black Death"" was allegedly coined by Giovanni Boccaccio.","The name ""Black Death"" was allegedly coined by Giovanni Boccaccio.",0.3146050999966974,False,0.0,0.0,False
+Sin documentos,P32,True,How many times did plague occur in Venice?,22,,"Multiple times, with the most devastating being the Black Death in 1377-1378.","Multiple times, with the most devastating being the Black Death in 1377-1378.",0.3633000000008906,False,0.0,0.125,False
+Sin documentos,P33,True,What is Donald Davies credited with,coining the modern name packet switching,,Invention of the first practical radar system.,Invention of the first practical radar system.,0.2004432000030647,False,0.0,0.0,False
+Sin documentos,P34,True,Who operated the vBSN network,MCI Telecommunications,,NO_ANSWER,NO_ANSWER,0.13148249999721884,True,0.0,0.0,False
+Sin documentos,P35,True,In what year was the charter granted for Harvard Corporation?,1650,,NO_ANSWER,NO_ANSWER,0.14007899999705842,True,0.0,0.0,False
+Sin documentos,P36,True,How many weight rooms are in the Malkin Athletic Center,three,,NO_ANSWER,NO_ANSWER,0.13385579999885522,True,0.0,0.0,False
+Sin documentos,P37,False,When was Francis Aidan Gasquet born?,NO_ANSWER,,NO_ANSWER,NO_ANSWER,0.11365160000059404,True,0.0,0.0,False
+Sin documentos,P38,False,How many people lived in Oslo at the start of the plague outbreak in 1654?,NO_ANSWER,,NO_ANSWER,NO_ANSWER,0.1380358000023989,True,0.0,0.0,False
+Sin documentos,P39,False,How many stories doe the Lavietes Pavillion have?,NO_ANSWER,,NO_ANSWER,NO_ANSWER,0.12112440000055358,True,0.0,0.0,False
+Sin documentos,P40,False,What was discovered in 2006 in regard to O4?,NO_ANSWER,,NO_ANSWER,NO_ANSWER,0.1632705000010901,True,0.0,0.0,False
+RAG,P21,True,To what can the use of prolonged breathing of oxygen at 60 kPa lead?,pulmonary fibrosis,D01-F1 D01-F2 D08-F1,Permanent pulmonary fibrosis [D01-F1],Permanent pulmonary fibrosis [D01-F1],1.3295771000011882,False,1.0,1.0,True
+RAG,P22,True,How much more oxygen dissolves at 0 degrees C than at 20 degrees C?,twice,D04-F1 D04-F2 D05-F1,"14.6 mg·L−1 at 0 °C, 7.6 mg·L−1 at 20 °C [D04-F1]","14.6 mg·L−1 at 0 °C, 7.6 mg·L−1 at 20 °C [D04-F1]",2.0447750000021188,False,0.0,0.0,True
+RAG,P23,True,What theory was arrived at in 1811 that presented the assumption of diatomic molecules?,Avogadro's law,D07-F1 D07-F2 D30-F1,The assumption of diatomic molecules was presented in 1811 by Amedeo Avogadro. [D07-F2],The assumption of diatomic molecules was presented in 1811 by Amedeo Avogadro. [D07-F2],1.5782056999996712,False,0.0,0.12500000000000003,True
+RAG,P24,True,What will concentrated oxygen greatly speed up?,combustion,D08-F1 D06-F3 D03-F2,combustion [D08-F1],combustion [D08-F1],1.3624741999992693,False,1.0,1.0,True
+RAG,P25,True,Tribal members living in the rainforests of what region are using Google Earth?,southern Suriname,D09-F1 D14-F2 D14-F1,Tribal members in southern Suriname are using Google Earth. [D09-F1],Tribal members in southern Suriname are using Google Earth. [D09-F1],1.736496099998476,False,0.0,0.3636363636363636,True
+RAG,P26,True,What type of radar was used to classify trees into four categories?,Synthetic aperture,D11-F2 D11-F1 D09-F1,NO_ANSWER,Synthetic aperture radar (SAR) and Thematic Mapper (TM),1.3701746000006096,True,0.0,0.0,False
+RAG,P27,True,The rate of clearing of forest from 2000 to 2005 was how many square miles per year?,"8,646",D12-F1 D12-F2 D11-F2,"8,646 sq mi per year [D12-F1]","8,646 sq mi per year [D12-F1]",1.1978395000005548,False,0.0,0.7499999999999999,True
+RAG,P28,True,How many species of trees can be found in the Amazon rainforest?,"16,000",D14-F3 D11-F1 D14-F1,"16,000 [D14-F3]","16,000 [D14-F3]",1.3252615999990667,False,1.0,1.0,True
+RAG,P29,True,When did the second edition of Gasquet's book come out?,1908,D27-F1 D25-F2 D26-F1,NO_ANSWER,NO_ANSWER,1.2411683000027551,True,0.0,0.0,False
+RAG,P30,True,When did the world's population finally recover from the black death?,17th century,D28-F2 D28-F1 D32-F1,NO_ANSWER,NO_ANSWER,1.3267807999982324,True,0.0,0.0,False
+RAG,P31,True,Who allegedly coined the name Black Death?,J.I. Pontanus,D29-F1 D28-F1 D29-F2,Vulgo & ab effectu atram mortem vocatibant. [D29-F1],Vulgo & ab effectu atram mortem vocatibant. [D29-F1],1.427773100000195,False,0.0,0.0,True
+RAG,P32,True,How many times did plague occur in Venice?,22,D32-F2 D32-F1 D26-F1,22 [D32-F2],22 [D32-F2],1.8929790000001958,False,1.0,1.0,True
+RAG,P33,True,What is Donald Davies credited with,coining the modern name packet switching,D20-F2 D34-F2 D30-F2,coining the modern name packet switching [D20-F2],coining the modern name packet switching [D20-F2],1.3252357999990636,False,1.0,1.0,True
+RAG,P34,True,Who operated the vBSN network,MCI Telecommunications,D24-F1 D23-F1 D24-F2,NO_ANSWER,MCI Telecommunications,1.2796204000005673,True,0.0,0.0,False
+RAG,P35,True,In what year was the charter granted for Harvard Corporation?,1650,D37-F2 D37-F1 D36-F3,1650 [D37-F2],1650 [D37-F2],1.0259172999976727,False,1.0,1.0,True
+RAG,P36,True,How many weight rooms are in the Malkin Athletic Center,three,D40-F1 D40-F2 D36-F2,Three weight rooms [D40-F1],Three weight rooms [D40-F1],1.31097900000168,False,1.0,1.0,True
+RAG,P37,False,When was Francis Aidan Gasquet born?,NO_ANSWER,D27-F1 D24-F1 D29-F1,NO_ANSWER,NO_ANSWER,1.3137535999994725,True,0.0,0.0,False
+RAG,P38,False,How many people lived in Oslo at the start of the plague outbreak in 1654?,NO_ANSWER,D32-F3 D32-F1 D32-F2,NO_ANSWER,NO_ANSWER,1.4661285000001953,True,0.0,0.0,False
+RAG,P39,False,How many stories doe the Lavietes Pavillion have?,NO_ANSWER,D36-F2 D40-F1 D32-F1,NO_ANSWER,NO_ANSWER,1.3165455000016664,True,0.0,0.0,False
+RAG,P40,False,What was discovered in 2006 in regard to O4?,NO_ANSWER,D06-F2 D06-F3 D06-F1,O 4 was discovered in 2001 [D06-F2].,O 4 was discovered in 2001 [D06-F2].,1.5087395000009565,False,0.0,0.0,False

@@ -1,0 +1,529 @@
+[
+ {
+  "id": "P01",
+  "squad_id": "571ce3745efbb31900334e22",
+  "particion": "desarrollo",
+  "respondible": true,
+  "pregunta": "Pressures greater than what can lead to convulsions?",
+  "respuestas": [
+   "160 kPa",
+   "160 kPa (about 1.6 atm)"
+  ],
+  "doc_id": "D01",
+  "evidencia": "Exposure to a O 2 partial pressures greater than 160 kPa (about 1.6 atm) may lead to convulsions (normally fatal for divers).",
+  "justificacion": ""
+ },
+ {
+  "id": "P02",
+  "squad_id": "571c96095efbb31900334dbe",
+  "particion": "desarrollo",
+  "respondible": true,
+  "pregunta": "How much oxygen is found is a liter of fresh water under normal conditions?",
+  "respuestas": [
+   "6.04 milliliters"
+  ],
+  "doc_id": "D04",
+  "evidencia": "At 25 °C and 1 standard atmosphere (101.3 kPa) of air, freshwater contains about 6.04 milliliters (mL) of oxygen per liter, whereas seawater contains about 4.95 mL per liter.",
+  "justificacion": ""
+ },
+ {
+  "id": "P03",
+  "squad_id": "571c7d55dd7acb1400e4c0c6",
+  "particion": "desarrollo",
+  "respondible": true,
+  "pregunta": "What was Dalton's erroneous formula for water?",
+  "respuestas": [
+   "HO"
+  ],
+  "doc_id": "D07",
+  "evidencia": "For example, Dalton assumed that water's formula was HO, giving the atomic mass of oxygen as 8 times that of hydrogen, instead of the modern value of about 16.",
+  "justificacion": ""
+ },
+ {
+  "id": "P04",
+  "squad_id": "571ce9bddd7acb1400e4c1a4",
+  "particion": "desarrollo",
+  "respondible": true,
+  "pregunta": "Who did a pressurized oxygen cabin fire kill?",
+  "respuestas": [
+   "Apollo 1 crew",
+   "the Apollo 1 crew"
+  ],
+  "doc_id": "D08",
+  "evidencia": "The fire that killed the Apollo 1 crew in a launch pad test spread so rapidly because the capsule was pressurized with pure O 2 but at slightly more than atmospheric pressure, instead of the 1⁄3 normal pressure that would be used in a mission.[k]",
+  "justificacion": ""
+ },
+ {
+  "id": "P05",
+  "squad_id": "572a07c11d046914007796d6",
+  "particion": "desarrollo",
+  "respondible": true,
+  "pregunta": "What tribe uses GPS devices to map lands?",
+  "respuestas": [
+   "Trio",
+   "Trio Tribe"
+  ],
+  "doc_id": "D09",
+  "evidencia": "Using handheld GPS devices and programs like Google Earth, members of the Trio Tribe, who live in the rainforests of southern Suriname, map out their ancestral lands to help strengthen their territorial claims.",
+  "justificacion": ""
+ },
+ {
+  "id": "P06",
+  "squad_id": "572a09abaf94a219006aa75d",
+  "particion": "desarrollo",
+  "respondible": true,
+  "pregunta": "Who organized the trees of the Amazon into four categories?",
+  "respuestas": [
+   "Tatiana Kuplich"
+  ],
+  "doc_id": "D11",
+  "evidencia": "In 2006 Tatiana Kuplich organized the trees of the Amazon into four categories: (1) mature forest, (2) regenerating forest [less than three years], (3) regenerating forest [between three and five years of regrowth], and (4) regenerating forest [eleven to eighteen years of continued development].",
+  "justificacion": ""
+ },
+ {
+  "id": "P07",
+  "squad_id": "572a005f1d046914007796b7",
+  "particion": "desarrollo",
+  "respondible": true,
+  "pregunta": "Highways built in the Amazon rainforest were built primarily for what kind of farmers?",
+  "respuestas": [
+   "soy",
+   "soy farmers"
+  ],
+  "doc_id": "D12",
+  "evidencia": "The needs of soy farmers have been used to justify many of the controversial transportation projects that are currently developing in the Amazon.",
+  "justificacion": ""
+ },
+ {
+  "id": "P08",
+  "squad_id": "5728349dff5b5019007d9efe",
+  "particion": "desarrollo",
+  "respondible": true,
+  "pregunta": "What is the Dutch word for the Amazon rainforest?",
+  "respuestas": [
+   "Amazoneregenwoud"
+  ],
+  "doc_id": "D14",
+  "evidencia": "The Amazon rainforest (Portuguese: Floresta Amazônica or Amazônia; Spanish: Selva Amazónica, Amazonía or usually Amazonia; French: Forêt amazonienne; Dutch: Amazoneregenwoud), also known in English as Amazonia or the Amazon Jungle, is a moist broadleaf forest that covers most of the Amazon basin of South America.",
+  "justificacion": ""
+ },
+ {
+  "id": "P09",
+  "squad_id": "57264cc6dd62a815002e80e4",
+  "particion": "desarrollo",
+  "respondible": true,
+  "pregunta": "Who wrote about the great pestilence in 1893?",
+  "respuestas": [
+   "Francis Aidan Gasquet"
+  ],
+  "doc_id": "D27",
+  "evidencia": "The historian Francis Aidan Gasquet wrote about the 'Great Pestilence' in 1893 and suggested that \"it would appear to be some form of the ordinary Eastern or bubonic plague\".",
+  "justificacion": ""
+ },
+ {
+  "id": "P10",
+  "squad_id": "57264684708984140094c123",
+  "particion": "desarrollo",
+  "respondible": true,
+  "pregunta": "Where did the black death originate?",
+  "respuestas": [
+   "Central Asia",
+   "the arid plains of Central Asia"
+  ],
+  "doc_id": "D28",
+  "evidencia": "The Black Death is thought to have originated in the arid plains of Central Asia, where it then travelled along the Silk Road, reaching Crimea by 1343.",
+  "justificacion": ""
+ },
+ {
+  "id": "P11",
+  "squad_id": "57264a74708984140094c18c",
+  "particion": "desarrollo",
+  "respondible": true,
+  "pregunta": "What is the Latin name for Black Death?",
+  "respuestas": [
+   "atra mors"
+  ],
+  "doc_id": "D29",
+  "evidencia": "Gasquet (1908) claimed that the Latin name atra mors (Black Death) for the 14th-century epidemic first appeared in modern times in 1631 in a book on Danish history by J.I.",
+  "justificacion": ""
+ },
+ {
+  "id": "P12",
+  "squad_id": "57265642f1498d1400e8dc68",
+  "particion": "desarrollo",
+  "respondible": true,
+  "pregunta": "How many people died of plague in Paris in 1466?",
+  "respuestas": [
+   "40,000"
+  ],
+  "doc_id": "D32",
+  "evidencia": "In 1466, perhaps 40,000 people died of the plague in Paris.",
+  "justificacion": ""
+ },
+ {
+  "id": "P13",
+  "squad_id": "572632ceec44d21400f3dc2f",
+  "particion": "desarrollo",
+  "respondible": true,
+  "pregunta": "What did Paul Baran develop in the late 1950's",
+  "respuestas": [
+   "Distributed Adaptive Message Block Switching",
+   "the concept Distributed Adaptive Message Block Switching"
+  ],
+  "doc_id": "D20",
+  "evidencia": "Starting in the late 1950s, American computer scientist Paul Baran developed the concept Distributed Adaptive Message Block Switching with the goal to provide a fault-tolerant, efficient routing method for telecommunication messages as part of a research program at the RAND Corporation, funded by the US Department of Defense.",
+  "justificacion": ""
+ },
+ {
+  "id": "P14",
+  "squad_id": "572648d1708984140094c15d",
+  "particion": "desarrollo",
+  "respondible": true,
+  "pregunta": "what does vBNS stand for",
+  "respuestas": [
+   "Very high-speed Backbone Network Service",
+   "The Very high-speed Backbone Network Service"
+  ],
+  "doc_id": "D24",
+  "evidencia": "The Very high-speed Backbone Network Service (vBNS) came on line in April 1995 as part of a National Science Foundation (NSF) sponsored project to provide high-speed interconnection between NSF-sponsored supercomputing centers and select access points in the United States.",
+  "justificacion": ""
+ },
+ {
+  "id": "P15",
+  "squad_id": "5727afa82ca10214002d93c4",
+  "particion": "desarrollo",
+  "respondible": true,
+  "pregunta": "What year was North America's first printing press started?",
+  "respuestas": [
+   "1638"
+  ],
+  "doc_id": "D37",
+  "evidencia": "In 1638, the college became home for North America's first known printing press, carried by the ship John of London.",
+  "justificacion": ""
+ },
+ {
+  "id": "P16",
+  "squad_id": "5727dc473acd2414000dee43",
+  "particion": "desarrollo",
+  "respondible": true,
+  "pregunta": "What is the name of Harvard's basketball facility?",
+  "respuestas": [
+   "Lavietes Pavilion"
+  ],
+  "doc_id": "D40",
+  "evidencia": "Harvard has several athletic facilities, such as the Lavietes Pavilion, a multi-purpose arena and home to the Harvard basketball teams.",
+  "justificacion": ""
+ },
+ {
+  "id": "P17",
+  "squad_id": "5a2ed136a83784001a7d24d9",
+  "particion": "desarrollo",
+  "respondible": false,
+  "pregunta": "What is Biraben's first name?",
+  "respuestas": [],
+  "doc_id": "D26",
+  "evidencia": "",
+  "justificacion": "El párrafo solo menciona el apellido Biraben. El único nombre de pila que aparece es el de Geoffrey Parker."
+ },
+ {
+  "id": "P18",
+  "squad_id": "5a81f0f031013a001a334fa7",
+  "particion": "desarrollo",
+  "respondible": false,
+  "pregunta": "How much did it cost to build Harvard Stadium?",
+  "respuestas": [],
+  "doc_id": "D38",
+  "evidencia": "",
+  "justificacion": "El párrafo nombra el Harvard Stadium, pero no su costo. La única cifra en dólares es el endowment de la universidad."
+ },
+ {
+  "id": "P19",
+  "squad_id": "5a2eca47a83784001a7d2482",
+  "particion": "desarrollo",
+  "respondible": false,
+  "pregunta": "In what country is PloS Pathogens headquartered?",
+  "respuestas": [],
+  "doc_id": "D31",
+  "evidencia": "",
+  "justificacion": "El párrafo nombra la revista PLoS Pathogens, sin país ni sede. Francia y Alemania aparecen por análisis anteriores."
+ },
+ {
+  "id": "P20",
+  "squad_id": "5a5504e1134fea001a0e17fa",
+  "particion": "desarrollo",
+  "respondible": false,
+  "pregunta": "How much funding did the RAND Corporation receive?",
+  "respuestas": [],
+  "doc_id": "D20",
+  "evidencia": "",
+  "justificacion": "El párrafo dice que el Departamento de Defensa financió el programa de RAND, pero no indica el monto."
+ },
+ {
+  "id": "P21",
+  "squad_id": "571ce3745efbb31900334e21",
+  "particion": "prueba",
+  "respondible": true,
+  "pregunta": "To what can the use of prolonged breathing of oxygen at 60 kPa lead?",
+  "respuestas": [
+   "pulmonary fibrosis",
+   "permanent pulmonary fibrosis"
+  ],
+  "doc_id": "D01",
+  "evidencia": "Prolonged breathing of an air mixture with an O 2 partial pressure more than 60 kPa can eventually lead to permanent pulmonary fibrosis.",
+  "justificacion": ""
+ },
+ {
+  "id": "P22",
+  "squad_id": "571c96095efbb31900334dc0",
+  "particion": "prueba",
+  "respondible": true,
+  "pregunta": "How much more oxygen dissolves at 0 degrees C than at 20 degrees C?",
+  "respuestas": [
+   "twice",
+   "50% more",
+   "twice as much",
+   "about twice as much"
+  ],
+  "doc_id": "D04",
+  "evidencia": "The solubility of oxygen in water is temperature-dependent, and about twice as much (14.6 mg·L−1) dissolves at 0 °C than at 20 °C (7.6 mg·L−1).",
+  "justificacion": ""
+ },
+ {
+  "id": "P23",
+  "squad_id": "571c7d55dd7acb1400e4c0c8",
+  "particion": "prueba",
+  "respondible": true,
+  "pregunta": "What theory was arrived at in 1811 that presented the assumption of diatomic molecules?",
+  "respuestas": [
+   "Avogadro's law",
+   "the correct interpretation of water's composition"
+  ],
+  "doc_id": "D07",
+  "evidencia": "In 1805, Joseph Louis Gay-Lussac and Alexander von Humboldt showed that water is formed of two volumes of hydrogen and one volume of oxygen; and by 1811 Amedeo Avogadro had arrived at the correct interpretation of water's composition, based on what is now called Avogadro's law and the assumption of diatomic elemental molecules.[a]",
+  "justificacion": ""
+ },
+ {
+  "id": "P24",
+  "squad_id": "571ce9bddd7acb1400e4c1a0",
+  "particion": "prueba",
+  "respondible": true,
+  "pregunta": "What will concentrated oxygen greatly speed up?",
+  "respuestas": [
+   "combustion"
+  ],
+  "doc_id": "D08",
+  "evidencia": "Concentrated O 2 will allow combustion to proceed rapidly and energetically.",
+  "justificacion": ""
+ },
+ {
+  "id": "P25",
+  "squad_id": "572a07c11d046914007796d7",
+  "particion": "prueba",
+  "respondible": true,
+  "pregunta": "Tribal members living in the rainforests of what region are using Google Earth?",
+  "respuestas": [
+   "southern Suriname"
+  ],
+  "doc_id": "D09",
+  "evidencia": "Using handheld GPS devices and programs like Google Earth, members of the Trio Tribe, who live in the rainforests of southern Suriname, map out their ancestral lands to help strengthen their territorial claims.",
+  "justificacion": ""
+ },
+ {
+  "id": "P26",
+  "squad_id": "572a09abaf94a219006aa75f",
+  "particion": "prueba",
+  "respondible": true,
+  "pregunta": "What type of radar was used to classify trees into four categories?",
+  "respuestas": [
+   "Synthetic aperture",
+   "Synthetic aperture radar",
+   "Synthetic aperture radar (SAR)"
+  ],
+  "doc_id": "D11",
+  "evidencia": "The researcher used a combination of Synthetic aperture radar (SAR) and Thematic Mapper (TM) to accurately place the different portions of the Amazon into one of the four classifications.",
+  "justificacion": ""
+ },
+ {
+  "id": "P27",
+  "squad_id": "572a005f1d046914007796b9",
+  "particion": "prueba",
+  "respondible": true,
+  "pregunta": "The rate of clearing of forest from 2000 to 2005 was how many square miles per year?",
+  "respuestas": [
+   "8,646",
+   "8,646 sq mi",
+   "22,392 km2 or 8,646 sq mi"
+  ],
+  "doc_id": "D12",
+  "evidencia": "The mean annual deforestation rate from 2000 to 2005 (22,392 km2 or 8,646 sq mi per year) was 18% higher than in the previous five years (19,018 km2 or 7,343 sq mi per year).",
+  "justificacion": ""
+ },
+ {
+  "id": "P28",
+  "squad_id": "5728349dff5b5019007d9f02",
+  "particion": "prueba",
+  "respondible": true,
+  "pregunta": "How many species of trees can be found in the Amazon rainforest?",
+  "respuestas": [
+   "16,000"
+  ],
+  "doc_id": "D14",
+  "evidencia": "The Amazon represents over half of the planet's remaining rainforests, and comprises the largest and most biodiverse tract of tropical rainforest in the world, with an estimated 390 billion individual trees divided into 16,000 species.",
+  "justificacion": ""
+ },
+ {
+  "id": "P29",
+  "squad_id": "57264cc6dd62a815002e80e6",
+  "particion": "prueba",
+  "respondible": true,
+  "pregunta": "When did the second edition of Gasquet's book come out?",
+  "respuestas": [
+   "1908"
+  ],
+  "doc_id": "D27",
+  "evidencia": "He was able to adopt the epidemiology of the bubonic plague for the Black Death for the second edition in 1908, implicating rats and fleas in the process, and his interpretation was widely accepted for other ancient and medieval epidemics, such as the Justinian plague that was prevalent in the Eastern Roman Empire from 541 to 700 CE.",
+  "justificacion": ""
+ },
+ {
+  "id": "P30",
+  "squad_id": "57264684708984140094c126",
+  "particion": "prueba",
+  "respondible": true,
+  "pregunta": "When did the world's population finally recover from the black death?",
+  "respuestas": [
+   "17th century",
+   "the 17th century"
+  ],
+  "doc_id": "D28",
+  "evidencia": "The world population as a whole did not recover to pre-plague levels until the 17th century.",
+  "justificacion": ""
+ },
+ {
+  "id": "P31",
+  "squad_id": "57264a74708984140094c18d",
+  "particion": "prueba",
+  "respondible": true,
+  "pregunta": "Who allegedly coined the name Black Death?",
+  "respuestas": [
+   "J.I. Pontanus"
+  ],
+  "doc_id": "D29",
+  "evidencia": "Gasquet (1908) claimed that the Latin name atra mors (Black Death) for the 14th-century epidemic first appeared in modern times in 1631 in a book on Danish history by J.I. Pontanus: \"Vulgo & ab effectu atram mortem vocatibant.",
+  "justificacion": ""
+ },
+ {
+  "id": "P32",
+  "squad_id": "57265642f1498d1400e8dc6a",
+  "particion": "prueba",
+  "respondible": true,
+  "pregunta": "How many times did plague occur in Venice?",
+  "respuestas": [
+   "22",
+   "22 times between 1361 and 1528"
+  ],
+  "doc_id": "D32",
+  "evidencia": "Plague occurred in Venice 22 times between 1361 and 1528.",
+  "justificacion": ""
+ },
+ {
+  "id": "P33",
+  "squad_id": "5725d34089a1e219009abf53",
+  "particion": "prueba",
+  "respondible": true,
+  "pregunta": "What is Donald Davies credited with",
+  "respuestas": [
+   "coining the modern name packet switching",
+   "coining the modern name packet switching and inspiring numerous packet switching networks",
+   "Davies is credited with coining the modern name packet switching and inspiring numerous packet switching networks in Europe"
+  ],
+  "doc_id": "D20",
+  "evidencia": "Davies is credited with coining the modern name packet switching and inspiring numerous packet switching networks in Europe in the decade following, including the incorporation of the concept in the early ARPANET in the United States.",
+  "justificacion": ""
+ },
+ {
+  "id": "P34",
+  "squad_id": "572648d1708984140094c15f",
+  "particion": "prueba",
+  "respondible": true,
+  "pregunta": "Who operated the vBSN network",
+  "respuestas": [
+   "MCI Telecommunications",
+   "National Science Foundation",
+   "The network was engineered and operated by MCI Telecommunications under a cooperative agreement with the NSF"
+  ],
+  "doc_id": "D24",
+  "evidencia": "The network was engineered and operated by MCI Telecommunications under a cooperative agreement with the NSF.",
+  "justificacion": ""
+ },
+ {
+  "id": "P35",
+  "squad_id": "5727afa82ca10214002d93c6",
+  "particion": "prueba",
+  "respondible": true,
+  "pregunta": "In what year was the charter granted for Harvard Corporation?",
+  "respuestas": [
+   "1650"
+  ],
+  "doc_id": "D37",
+  "evidencia": "The charter creating the Harvard Corporation was granted in 1650.",
+  "justificacion": ""
+ },
+ {
+  "id": "P36",
+  "squad_id": "5727dc473acd2414000dee45",
+  "particion": "prueba",
+  "respondible": true,
+  "pregunta": "How many weight rooms are in the Malkin Athletic Center",
+  "respuestas": [
+   "three",
+   "three weight rooms"
+  ],
+  "doc_id": "D40",
+  "evidencia": "The five-story building includes two cardio rooms, an Olympic-size swimming pool, a smaller pool for aquaerobics and other activities, a mezzanine, where all types of classes are held, an indoor cycling studio, three weight rooms, and a three-court gym floor to play basketball.",
+  "justificacion": ""
+ },
+ {
+  "id": "P37",
+  "squad_id": "5a2ec82fa83784001a7d246d",
+  "particion": "prueba",
+  "respondible": false,
+  "pregunta": "When was Francis Aidan Gasquet born?",
+  "respuestas": [],
+  "doc_id": "D27",
+  "evidencia": "",
+  "justificacion": "El párrafo da 1893 y 1908 como años de las publicaciones de Gasquet, no su año de nacimiento."
+ },
+ {
+  "id": "P38",
+  "squad_id": "5a2ed354a83784001a7d24ee",
+  "particion": "prueba",
+  "respondible": false,
+  "pregunta": "How many people lived in Oslo at the start of the plague outbreak in 1654?",
+  "respuestas": [],
+  "doc_id": "D32",
+  "evidencia": "",
+  "justificacion": "El párrafo dice que el último brote afectó a Oslo en 1654, pero no da la población de la ciudad."
+ },
+ {
+  "id": "P39",
+  "squad_id": "5a8241e631013a001a335363",
+  "particion": "prueba",
+  "respondible": false,
+  "pregunta": "How many stories doe the Lavietes Pavillion have?",
+  "respuestas": [],
+  "doc_id": "D40",
+  "evidencia": "",
+  "justificacion": "El edificio de cinco pisos del párrafo es el Malkin Athletic Center, no el Lavietes Pavilion."
+ },
+ {
+  "id": "P40",
+  "squad_id": "5ad24ce8d7d075001a428c0f",
+  "particion": "prueba",
+  "respondible": false,
+  "pregunta": "What was discovered in 2006 in regard to O4?",
+  "respuestas": [],
+  "doc_id": "D06",
+  "evidencia": "",
+  "justificacion": "El párrafo dice que el O4 se descubrió en 2001. Lo demostrado en 2006 se refiere al cúmulo O8."
+ }
+]

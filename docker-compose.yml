@@ -1,0 +1,30 @@
+services:
+  ollama:
+    image: ollama/ollama
+    ports:
+      - "11435:11434"   # 11435 en el equipo, para no chocar con un Ollama local
+    volumes:
+      - ollama:/root/.ollama   # modelos descargados
+
+  modelos:   # descarga los modelos y termina
+    image: ollama/ollama
+    depends_on:
+      - ollama
+    environment:
+      - OLLAMA_HOST=ollama:11434
+    entrypoint: ["sh", "-c", "ollama pull llama3.2:3b && ollama pull nomic-embed-text"]
+
+  api:
+    build: .
+    depends_on:
+      modelos:
+        condition: service_completed_successfully
+    ports:
+      - "8000:8000"
+    environment:
+      - OLLAMA_URL=http://ollama:11434
+    volumes:
+      - ./data:/app/data   # corpus e índice
+
+volumes:
+  ollama:

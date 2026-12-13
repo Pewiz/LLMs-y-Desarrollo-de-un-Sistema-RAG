@@ -1,0 +1,362 @@
+[
+ {
+  "id": "D01",
+  "titulo": "Oxygen",
+  "parrafo": 40,
+  "texto": "Oxygen toxicity to the lungs and central nervous system can also occur in deep scuba diving and surface supplied diving. Prolonged breathing of an air mixture with an O 2 partial pressure more than 60 kPa can eventually lead to permanent pulmonary fibrosis. Exposure to a O 2 partial pressures greater than 160 kPa (about 1.6 atm) may lead to convulsions (normally fatal for divers). Acute oxygen toxicity (causing seizures, its most feared effect for divers) can occur by breathing an air mixture with 21% O 2 at 66 m or more of depth; the same thing can occur by breathing 100% O 2 at only 6 m.",
+  "fuente": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+  "version": "SQuAD v2.0 (dev)",
+  "fecha_acceso": "2026-12-13"
+ },
+ {
+  "id": "D02",
+  "titulo": "Oxygen",
+  "parrafo": 7,
+  "texto": "Oxygen is present in the atmosphere in trace quantities in the form of carbon dioxide (CO 2). The Earth's crustal rock is composed in large part of oxides of silicon (silica SiO 2, as found in granite and quartz), aluminium (aluminium oxide Al 2O 3, in bauxite and corundum), iron (iron(III) oxide Fe 2O 3, in hematite and rust), and calcium carbonate (in limestone). The rest of the Earth's crust is also made of oxygen compounds, in particular various complex silicates (in silicate minerals). The Earth's mantle, of much larger mass than the crust, is largely composed of silicates of magnesium and iron.",
+  "fuente": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+  "version": "SQuAD v2.0 (dev)",
+  "fecha_acceso": "2026-12-13"
+ },
+ {
+  "id": "D03",
+  "titulo": "Oxygen",
+  "parrafo": 1,
+  "texto": "Many major classes of organic molecules in living organisms, such as proteins, nucleic acids, carbohydrates, and fats, contain oxygen, as do the major inorganic compounds that are constituents of animal shells, teeth, and bone. Most of the mass of living organisms is oxygen as it is a part of water, the major constituent of lifeforms. Oxygen is used in cellular respiration and released by photosynthesis, which uses the energy of sunlight to produce oxygen from water. It is too chemically reactive to remain a free element in air without being continuously replenished by the photosynthetic action of living organisms. Another form (allotrope) of oxygen, ozone (O 3), strongly absorbs UVB radiation and consequently the high-altitude ozone layer helps protect the biosphere from ultraviolet radiation, but is a pollutant near the surface where it is a by-product of smog. At even higher low earth orbit altitudes, sufficient atomic oxygen is present to cause erosion for spacecraft.",
+  "fuente": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+  "version": "SQuAD v2.0 (dev)",
+  "fecha_acceso": "2026-12-13"
+ },
+ {
+  "id": "D04",
+  "titulo": "Oxygen",
+  "parrafo": 17,
+  "texto": "Oxygen is more soluble in water than nitrogen is. Water in equilibrium with air contains approximately 1 molecule of dissolved O 2 for every 2 molecules of N 2, compared to an atmospheric ratio of approximately 1:4. The solubility of oxygen in water is temperature-dependent, and about twice as much (14.6 mg·L−1) dissolves at 0 °C than at 20 °C (7.6 mg·L−1). At 25 °C and 1 standard atmosphere (101.3 kPa) of air, freshwater contains about 6.04 milliliters (mL) of oxygen per liter, whereas seawater contains about 4.95 mL per liter. At 5 °C the solubility increases to 9.0 mL (50% more than at 25 °C) per liter for water and 7.2 mL (45% more) per liter for sea water.",
+  "fuente": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+  "version": "SQuAD v2.0 (dev)",
+  "fecha_acceso": "2026-12-13"
+ },
+ {
+  "id": "D05",
+  "titulo": "Oxygen",
+  "parrafo": 15,
+  "texto": "The common allotrope of elemental oxygen on Earth is called dioxygen, O 2. It is the form that is a major part of the Earth's atmosphere (see Occurrence). O2 has a bond length of 121 pm and a bond energy of 498 kJ·mol−1, which is smaller than the energy of other double bonds or pairs of single bonds in the biosphere and responsible for the exothermic reaction of O2 with any organic molecule. Due to its energy content, O2 is used by complex forms of life, such as animals, in cellular respiration (see Biological role). Other aspects of O 2 are covered in the remainder of this article.",
+  "fuente": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+  "version": "SQuAD v2.0 (dev)",
+  "fecha_acceso": "2026-12-13"
+ },
+ {
+  "id": "D06",
+  "titulo": "Oxygen",
+  "parrafo": 14,
+  "texto": "Trioxygen (O 3) is usually known as ozone and is a very reactive allotrope of oxygen that is damaging to lung tissue. Ozone is produced in the upper atmosphere when O 2 combines with atomic oxygen made by the splitting of O 2 by ultraviolet (UV) radiation. Since ozone absorbs strongly in the UV region of the spectrum, the ozone layer of the upper atmosphere functions as a protective radiation shield for the planet. Near the Earth's surface, it is a pollutant formed as a by-product of automobile exhaust. The metastable molecule tetraoxygen (O 4) was discovered in 2001, and was assumed to exist in one of the six phases of solid oxygen. It was proven in 2006 that this phase, created by pressurizing O 2 to 20 GPa, is in fact a rhombohedral O 8 cluster. This cluster has the potential to be a much more powerful oxidizer than either O 2 or O 3 and may therefore be used in rocket fuel. A metallic phase was discovered in 1990 when solid oxygen is subjected to a pressure of above 96 GPa and it was shown in 1998 that at very low temperatures, this phase becomes superconducting.",
+  "fuente": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+  "version": "SQuAD v2.0 (dev)",
+  "fecha_acceso": "2026-12-13"
+ },
+ {
+  "id": "D07",
+  "titulo": "Oxygen",
+  "parrafo": 8,
+  "texto": "John Dalton's original atomic hypothesis assumed that all elements were monatomic and that the atoms in compounds would normally have the simplest atomic ratios with respect to one another. For example, Dalton assumed that water's formula was HO, giving the atomic mass of oxygen as 8 times that of hydrogen, instead of the modern value of about 16. In 1805, Joseph Louis Gay-Lussac and Alexander von Humboldt showed that water is formed of two volumes of hydrogen and one volume of oxygen; and by 1811 Amedeo Avogadro had arrived at the correct interpretation of water's composition, based on what is now called Avogadro's law and the assumption of diatomic elemental molecules.[a]",
+  "fuente": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+  "version": "SQuAD v2.0 (dev)",
+  "fecha_acceso": "2026-12-13"
+ },
+ {
+  "id": "D08",
+  "titulo": "Oxygen",
+  "parrafo": 6,
+  "texto": "Concentrated O 2 will allow combustion to proceed rapidly and energetically. Steel pipes and storage vessels used to store and transmit both gaseous and liquid oxygen will act as a fuel; and therefore the design and manufacture of O 2 systems requires special training to ensure that ignition sources are minimized. The fire that killed the Apollo 1 crew in a launch pad test spread so rapidly because the capsule was pressurized with pure O 2 but at slightly more than atmospheric pressure, instead of the 1⁄3 normal pressure that would be used in a mission.[k]",
+  "fuente": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+  "version": "SQuAD v2.0 (dev)",
+  "fecha_acceso": "2026-12-13"
+ },
+ {
+  "id": "D09",
+  "titulo": "Amazon_rainforest",
+  "parrafo": 17,
+  "texto": "The use of remote sensing for the conservation of the Amazon is also being used by the indigenous tribes of the basin to protect their tribal lands from commercial interests. Using handheld GPS devices and programs like Google Earth, members of the Trio Tribe, who live in the rainforests of southern Suriname, map out their ancestral lands to help strengthen their territorial claims. Currently, most tribes in the Amazon do not have clearly defined boundaries, making it easier for commercial ventures to target their territories.",
+  "fuente": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+  "version": "SQuAD v2.0 (dev)",
+  "fecha_acceso": "2026-12-13"
+ },
+ {
+  "id": "D10",
+  "titulo": "Amazon_rainforest",
+  "parrafo": 2,
+  "texto": "During the mid-Eocene, it is believed that the drainage basin of the Amazon was split along the middle of the continent by the Purus Arch. Water on the eastern side flowed toward the Atlantic, while to the west water flowed toward the Pacific across the Amazonas Basin. As the Andes Mountains rose, however, a large basin was created that enclosed a lake; now known as the Solimões Basin. Within the last 5–10 million years, this accumulating water broke through the Purus Arch, joining the easterly flow toward the Atlantic.",
+  "fuente": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+  "version": "SQuAD v2.0 (dev)",
+  "fecha_acceso": "2026-12-13"
+ },
+ {
+  "id": "D11",
+  "titulo": "Amazon_rainforest",
+  "parrafo": 18,
+  "texto": "To accurately map the Amazon's biomass and subsequent carbon related emissions, the classification of tree growth stages within different parts of the forest is crucial. In 2006 Tatiana Kuplich organized the trees of the Amazon into four categories: (1) mature forest, (2) regenerating forest [less than three years], (3) regenerating forest [between three and five years of regrowth], and (4) regenerating forest [eleven to eighteen years of continued development]. The researcher used a combination of Synthetic aperture radar (SAR) and Thematic Mapper (TM) to accurately place the different portions of the Amazon into one of the four classifications.",
+  "fuente": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+  "version": "SQuAD v2.0 (dev)",
+  "fecha_acceso": "2026-12-13"
+ },
+ {
+  "id": "D12",
+  "titulo": "Amazon_rainforest",
+  "parrafo": 13,
+  "texto": "The needs of soy farmers have been used to justify many of the controversial transportation projects that are currently developing in the Amazon. The first two highways successfully opened up the rainforest and led to increased settlement and deforestation. The mean annual deforestation rate from 2000 to 2005 (22,392 km2 or 8,646 sq mi per year) was 18% higher than in the previous five years (19,018 km2 or 7,343 sq mi per year). Although deforestation has declined significantly in the Brazilian Amazon between 2004 and 2014, there has been an increase to the present day.",
+  "fuente": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+  "version": "SQuAD v2.0 (dev)",
+  "fecha_acceso": "2026-12-13"
+ },
+ {
+  "id": "D13",
+  "titulo": "Amazon_rainforest",
+  "parrafo": 1,
+  "texto": "Following the Cretaceous–Paleogene extinction event, the extinction of the dinosaurs and the wetter climate may have allowed the tropical rainforest to spread out across the continent. From 66–34 Mya, the rainforest extended as far south as 45°. Climate fluctuations during the last 34 million years have allowed savanna regions to expand into the tropics. During the Oligocene, for example, the rainforest spanned a relatively narrow band. It expanded again during the Middle Miocene, then retracted to a mostly inland formation at the last glacial maximum. However, the rainforest still managed to thrive during these glacial periods, allowing for the survival and evolution of a broad diversity of species.",
+  "fuente": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+  "version": "SQuAD v2.0 (dev)",
+  "fecha_acceso": "2026-12-13"
+ },
+ {
+  "id": "D14",
+  "titulo": "Amazon_rainforest",
+  "parrafo": 0,
+  "texto": "The Amazon rainforest (Portuguese: Floresta Amazônica or Amazônia; Spanish: Selva Amazónica, Amazonía or usually Amazonia; French: Forêt amazonienne; Dutch: Amazoneregenwoud), also known in English as Amazonia or the Amazon Jungle, is a moist broadleaf forest that covers most of the Amazon basin of South America. This basin encompasses 7,000,000 square kilometres (2,700,000 sq mi), of which 5,500,000 square kilometres (2,100,000 sq mi) are covered by the rainforest. This region includes territory belonging to nine nations. The majority of the forest is contained within Brazil, with 60% of the rainforest, followed by Peru with 13%, Colombia with 10%, and with minor amounts in Venezuela, Ecuador, Bolivia, Guyana, Suriname and French Guiana. States or departments in four nations contain \"Amazonas\" in their names. The Amazon represents over half of the planet's remaining rainforests, and comprises the largest and most biodiverse tract of tropical rainforest in the world, with an estimated 390 billion individual trees divided into 16,000 species.",
+  "fuente": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+  "version": "SQuAD v2.0 (dev)",
+  "fecha_acceso": "2026-12-13"
+ },
+ {
+  "id": "D15",
+  "titulo": "Amazon_rainforest",
+  "parrafo": 16,
+  "texto": "As indigenous territories continue to be destroyed by deforestation and ecocide, such as in the Peruvian Amazon indigenous peoples' rainforest communities continue to disappear, while others, like the Urarina continue to struggle to fight for their cultural survival and the fate of their forested territories. Meanwhile, the relationship between non-human primates in the subsistence and symbolism of indigenous lowland South American peoples has gained increased attention, as have ethno-biology and community-based conservation efforts.",
+  "fuente": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+  "version": "SQuAD v2.0 (dev)",
+  "fecha_acceso": "2026-12-13"
+ },
+ {
+  "id": "D16",
+  "titulo": "Amazon_rainforest",
+  "parrafo": 3,
+  "texto": "There is evidence that there have been significant changes in Amazon rainforest vegetation over the last 21,000 years through the Last Glacial Maximum (LGM) and subsequent deglaciation. Analyses of sediment deposits from Amazon basin paleolakes and from the Amazon Fan indicate that rainfall in the basin during the LGM was lower than for the present, and this was almost certainly associated with reduced moist tropical vegetation cover in the basin. There is debate, however, over how extensive this reduction was. Some scientists argue that the rainforest was reduced to small, isolated refugia separated by open forest and grassland; other scientists argue that the rainforest remained largely intact but extended less far to the north, south, and east than is seen today. This debate has proved difficult to resolve because the practical limitations of working in the rainforest mean that data sampling is biased away from the center of the Amazon basin, and both explanations are reasonably well supported by the available data.",
+  "fuente": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+  "version": "SQuAD v2.0 (dev)",
+  "fecha_acceso": "2026-12-13"
+ },
+ {
+  "id": "D17",
+  "titulo": "Packet_switching",
+  "parrafo": 7,
+  "texto": "Both X.25 and Frame Relay provide connection-oriented operations. But X.25 does it at the network layer of the OSI Model. Frame Relay does it at level two, the data link layer. Another major difference between X.25 and Frame Relay is that X.25 requires a handshake between the communicating parties before any user packets are transmitted. Frame Relay does not define any such handshakes. X.25 does not define any operations inside the packet network. It only operates at the user-network-interface (UNI). Thus, the network provider is free to use any procedure it wishes inside the network. X.25 does specify some limited re-transmission procedures at the UNI, and its link layer protocol (LAPB) provides conventional HDLC-type link management procedures. Frame Relay is a modified version of ISDN's layer two protocol, LAPD and LAPB. As such, its integrity operations pertain only between nodes on a link, not end-to-end. Any retransmissions must be carried out by higher layer protocols. The X.25 UNI protocol is part of the X.25 protocol suite, which consists of the lower three layers of the OSI Model. It was widely used at the UNI for packet switching networks during the 1980s and early 1990s, to provide a standardized interface into and out of packet networks. Some implementations used X.25 within the network as well, but its connection-oriented features made this setup cumbersome and inefficient. Frame relay operates principally at layer two of the OSI Model. However, its address field (the Data Link Connection ID, or DLCI) can be used at the OSI network layer, with a minimum set of procedures. Thus, it rids itself of many X.25 layer 3 encumbrances, but still has the DLCI as an ID beyond a node-to-node layer two link protocol. The simplicity of Frame Relay makes it faster and more efficient than X.25. Because Frame relay is a data link layer protocol, like X.25 it does not define internal network routing operations. For X.25 its packet IDs---the virtual circuit and virtual channel numbers have to be correlated to network addresses. The same is true for Frame Relays DLCI. How this is done is up to the network provider. Frame Relay, by virtue of having no network layer procedures is connection-oriented at layer two, by using the HDLC/LAPD/LAPB Set Asynchronous Balanced Mode (SABM). X.25 connections are typically established for each communication session, but it does have a feature allowing a limited amount of traffic to be passed across the UNI without the connection-oriented handshake. For a while, Frame Relay was used to interconnect LANs across wide area networks. However, X.25 and well as Frame Relay have been supplanted by the Internet Protocol (IP) at the network layer, and the Asynchronous Transfer Mode (ATM) and or versions of Multi-Protocol Label Switching (MPLS) at layer two. A typical configuration is to run IP over ATM or a version of MPLS. <Uyless Black, X.25 and Related Protocols, IEEE Computer Society, 1991> <Uyless Black, Frame Relay Networks, McGraw-Hill, 1998> <Uyless Black, MPLS and Label Switching Networks, Prentice Hall, 2001> < Uyless Black, ATM, Volume I, Prentice Hall, 1995>",
+  "fuente": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+  "version": "SQuAD v2.0 (dev)",
+  "fecha_acceso": "2026-12-13"
+ },
+ {
+  "id": "D18",
+  "titulo": "Packet_switching",
+  "parrafo": 16,
+  "texto": "There were two kinds of X.25 networks. Some such as DATAPAC and TRANSPAC were initially implemented with an X.25 external interface. Some older networks such as TELENET and TYMNET were modified to provide a X.25 host interface in addition to older host connection schemes. DATAPAC was developed by Bell Northern Research which was a joint venture of Bell Canada (a common carrier) and Northern Telecom (a telecommunications equipment supplier). Northern Telecom sold several DATAPAC clones to foreign PTTs including the Deutsche Bundespost. X.75 and X.121 allowed the interconnection of national X.25 networks. A user or host could call a host on a foreign network by including the DNIC of the remote network as part of the destination address.[citation needed]",
+  "fuente": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+  "version": "SQuAD v2.0 (dev)",
+  "fecha_acceso": "2026-12-13"
+ },
+ {
+  "id": "D19",
+  "titulo": "Packet_switching",
+  "parrafo": 19,
+  "texto": "The Computer Science Network (CSNET) was a computer network funded by the U.S. National Science Foundation (NSF) that began operation in 1981. Its purpose was to extend networking benefits, for computer science departments at academic and research institutions that could not be directly connected to ARPANET, due to funding or authorization limitations. It played a significant role in spreading awareness of, and access to, national networking and was a major milestone on the path to development of the global Internet.",
+  "fuente": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+  "version": "SQuAD v2.0 (dev)",
+  "fecha_acceso": "2026-12-13"
+ },
+ {
+  "id": "D20",
+  "titulo": "Packet_switching",
+  "parrafo": 0,
+  "texto": "Starting in the late 1950s, American computer scientist Paul Baran developed the concept Distributed Adaptive Message Block Switching with the goal to provide a fault-tolerant, efficient routing method for telecommunication messages as part of a research program at the RAND Corporation, funded by the US Department of Defense. This concept contrasted and contradicted the theretofore established principles of pre-allocation of network bandwidth, largely fortified by the development of telecommunications in the Bell System. The new concept found little resonance among network implementers until the independent work of Donald Davies at the National Physical Laboratory (United Kingdom) (NPL) in the late 1960s. Davies is credited with coining the modern name packet switching and inspiring numerous packet switching networks in Europe in the decade following, including the incorporation of the concept in the early ARPANET in the United States.",
+  "fuente": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+  "version": "SQuAD v2.0 (dev)",
+  "fecha_acceso": "2026-12-13"
+ },
+ {
+  "id": "D21",
+  "titulo": "Packet_switching",
+  "parrafo": 17,
+  "texto": "AUSTPAC was an Australian public X.25 network operated by Telstra. Started by Telecom Australia in the early 1980s, AUSTPAC was Australia's first public packet-switched data network, supporting applications such as on-line betting, financial applications — the Australian Tax Office made use of AUSTPAC — and remote terminal access to academic institutions, who maintained their connections to AUSTPAC up until the mid-late 1990s in some cases. Access can be via a dial-up terminal to a PAD, or, by linking a permanent X.25 node to the network.[citation needed]",
+  "fuente": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+  "version": "SQuAD v2.0 (dev)",
+  "fecha_acceso": "2026-12-13"
+ },
+ {
+  "id": "D22",
+  "titulo": "Packet_switching",
+  "parrafo": 6,
+  "texto": "Connection-oriented transmission requires a setup phase in each involved node before any packet is transferred to establish the parameters of communication. The packets include a connection identifier rather than address information and are negotiated between endpoints so that they are delivered in order and with error checking. Address information is only transferred to each node during the connection set-up phase, when the route to the destination is discovered and an entry is added to the switching table in each network node through which the connection passes. The signaling protocols used allow the application to specify its requirements and discover link parameters. Acceptable values for service parameters may be negotiated. Routing a packet requires the node to look up the connection id in a table. The packet header can be small, as it only needs to contain this code and any information, such as length, timestamp, or sequence number, which is different for different packets.",
+  "fuente": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+  "version": "SQuAD v2.0 (dev)",
+  "fecha_acceso": "2026-12-13"
+ },
+ {
+  "id": "D23",
+  "titulo": "Packet_switching",
+  "parrafo": 13,
+  "texto": "Merit Network, Inc., an independent non-profit 501(c)(3) corporation governed by Michigan's public universities, was formed in 1966 as the Michigan Educational Research Information Triad to explore computer networking between three of Michigan's public universities as a means to help the state's educational and economic development. With initial support from the State of Michigan and the National Science Foundation (NSF), the packet-switched network was first demonstrated in December 1971 when an interactive host to host connection was made between the IBM mainframe computer systems at the University of Michigan in Ann Arbor and Wayne State University in Detroit. In October 1972 connections to the CDC mainframe at Michigan State University in East Lansing completed the triad. Over the next several years in addition to host to host interactive connections the network was enhanced to support terminal to host connections, host to host batch connections (remote job submission, remote printing, batch file transfer), interactive file transfer, gateways to the Tymnet and Telenet public data networks, X.25 host attachments, gateways to X.25 data networks, Ethernet attached hosts, and eventually TCP/IP and additional public universities in Michigan join the network. All of this set the stage for Merit's role in the NSFNET project starting in the mid-1980s.",
+  "fuente": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+  "version": "SQuAD v2.0 (dev)",
+  "fecha_acceso": "2026-12-13"
+ },
+ {
+  "id": "D24",
+  "titulo": "Packet_switching",
+  "parrafo": 22,
+  "texto": "The Very high-speed Backbone Network Service (vBNS) came on line in April 1995 as part of a National Science Foundation (NSF) sponsored project to provide high-speed interconnection between NSF-sponsored supercomputing centers and select access points in the United States. The network was engineered and operated by MCI Telecommunications under a cooperative agreement with the NSF. By 1998, the vBNS had grown to connect more than 100 universities and research and engineering institutions via 12 national points of presence with DS-3 (45 Mbit/s), OC-3c (155 Mbit/s), and OC-12c (622 Mbit/s) links on an all OC-12c backbone, a substantial engineering feat for that time. The vBNS installed one of the first ever production OC-48c (2.5 Gbit/s) IP links in February 1999 and went on to upgrade the entire backbone to OC-48c.",
+  "fuente": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+  "version": "SQuAD v2.0 (dev)",
+  "fecha_acceso": "2026-12-13"
+ },
+ {
+  "id": "D25",
+  "titulo": "Black_Death",
+  "parrafo": 14,
+  "texto": "It is recognised that an epidemiological account of the plague is as important as an identification of symptoms, but researchers are hampered by the lack of reliable statistics from this period. Most work has been done on the spread of the plague in England, and even estimates of overall population at the start vary by over 100% as no census was undertaken between the time of publication of the Domesday Book and the year 1377. Estimates of plague victims are usually extrapolated from figures from the clergy.",
+  "fuente": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+  "version": "SQuAD v2.0 (dev)",
+  "fecha_acceso": "2026-12-13"
+ },
+ {
+  "id": "D26",
+  "titulo": "Black_Death",
+  "parrafo": 18,
+  "texto": "The plague repeatedly returned to haunt Europe and the Mediterranean throughout the 14th to 17th centuries. According to Biraben, the plague was present somewhere in Europe in every year between 1346 and 1671. The Second Pandemic was particularly widespread in the following years: 1360–63; 1374; 1400; 1438–39; 1456–57; 1464–66; 1481–85; 1500–03; 1518–31; 1544–48; 1563–66; 1573–88; 1596–99; 1602–11; 1623–40; 1644–54; and 1664–67. Subsequent outbreaks, though severe, marked the retreat from most of Europe (18th century) and northern Africa (19th century). According to Geoffrey Parker, \"France alone lost almost a million people to the plague in the epidemic of 1628–31.\"",
+  "fuente": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+  "version": "SQuAD v2.0 (dev)",
+  "fecha_acceso": "2026-12-13"
+ },
+ {
+  "id": "D27",
+  "titulo": "Black_Death",
+  "parrafo": 8,
+  "texto": "The historian Francis Aidan Gasquet wrote about the 'Great Pestilence' in 1893 and suggested that \"it would appear to be some form of the ordinary Eastern or bubonic plague\". He was able to adopt the epidemiology of the bubonic plague for the Black Death for the second edition in 1908, implicating rats and fleas in the process, and his interpretation was widely accepted for other ancient and medieval epidemics, such as the Justinian plague that was prevalent in the Eastern Roman Empire from 541 to 700 CE.",
+  "fuente": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+  "version": "SQuAD v2.0 (dev)",
+  "fecha_acceso": "2026-12-13"
+ },
+ {
+  "id": "D28",
+  "titulo": "Black_Death",
+  "parrafo": 0,
+  "texto": "The Black Death is thought to have originated in the arid plains of Central Asia, where it then travelled along the Silk Road, reaching Crimea by 1343. From there, it was most likely carried by Oriental rat fleas living on the black rats that were regular passengers on merchant ships. Spreading throughout the Mediterranean and Europe, the Black Death is estimated to have killed 30–60% of Europe's total population. In total, the plague reduced the world population from an estimated 450 million down to 350–375 million in the 14th century. The world population as a whole did not recover to pre-plague levels until the 17th century. The plague recurred occasionally in Europe until the 19th century.",
+  "fuente": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+  "version": "SQuAD v2.0 (dev)",
+  "fecha_acceso": "2026-12-13"
+ },
+ {
+  "id": "D29",
+  "titulo": "Black_Death",
+  "parrafo": 5,
+  "texto": "Gasquet (1908) claimed that the Latin name atra mors (Black Death) for the 14th-century epidemic first appeared in modern times in 1631 in a book on Danish history by J.I. Pontanus: \"Vulgo & ab effectu atram mortem vocatibant. (\"Commonly and from its effects, they called it the black death\"). The name spread through Scandinavia and then Germany, gradually becoming attached to the mid 14th-century epidemic as a proper name. In England, it was not until 1823 that the medieval epidemic was first called the Black Death.",
+  "fuente": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+  "version": "SQuAD v2.0 (dev)",
+  "fecha_acceso": "2026-12-13"
+ },
+ {
+  "id": "D30",
+  "titulo": "Black_Death",
+  "parrafo": 13,
+  "texto": "The plague theory was first significantly challenged by the work of British bacteriologist J. F. D. Shrewsbury in 1970, who noted that the reported rates of mortality in rural areas during the 14th-century pandemic were inconsistent with the modern bubonic plague, leading him to conclude that contemporary accounts were exaggerations. In 1984 zoologist Graham Twigg produced the first major work to challenge the bubonic plague theory directly, and his doubts about the identity of the Black Death have been taken up by a number of authors, including Samuel K. Cohn, Jr. (2002), David Herlihy (1997), and Susan Scott and Christopher Duncan (2001).",
+  "fuente": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+  "version": "SQuAD v2.0 (dev)",
+  "fecha_acceso": "2026-12-13"
+ },
+ {
+  "id": "D31",
+  "titulo": "Black_Death",
+  "parrafo": 10,
+  "texto": "In October 2010, the open-access scientific journal PLoS Pathogens published a paper by a multinational team who undertook a new investigation into the role of Yersinia pestis in the Black Death following the disputed identification by Drancourt and Raoult in 1998. They assessed the presence of DNA/RNA with Polymerase Chain Reaction (PCR) techniques for Y. pestis from the tooth sockets in human skeletons from mass graves in northern, central and southern Europe that were associated archaeologically with the Black Death and subsequent resurgences. The authors concluded that this new research, together with prior analyses from the south of France and Germany, \". . . ends the debate about the etiology of the Black Death, and unambiguously demonstrates that Y. pestis was the causative agent of the epidemic plague that devastated Europe during the Middle Ages\".",
+  "fuente": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+  "version": "SQuAD v2.0 (dev)",
+  "fecha_acceso": "2026-12-13"
+ },
+ {
+  "id": "D32",
+  "titulo": "Black_Death",
+  "parrafo": 20,
+  "texto": "In 1466, perhaps 40,000 people died of the plague in Paris. During the 16th and 17th centuries, the plague was present in Paris around 30 per cent of the time. The Black Death ravaged Europe for three years before it continued on into Russia, where the disease was present somewhere in the country 25 times between 1350 to 1490. Plague epidemics ravaged London in 1563, 1593, 1603, 1625, 1636, and 1665, reducing its population by 10 to 30% during those years. Over 10% of Amsterdam's population died in 1623–25, and again in 1635–36, 1655, and 1664. Plague occurred in Venice 22 times between 1361 and 1528. The plague of 1576–77 killed 50,000 in Venice, almost a third of the population. Late outbreaks in central Europe included the Italian Plague of 1629–1631, which is associated with troop movements during the Thirty Years' War, and the Great Plague of Vienna in 1679. Over 60% of Norway's population died in 1348–50. The last plague outbreak ravaged Oslo in 1654.",
+  "fuente": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+  "version": "SQuAD v2.0 (dev)",
+  "fecha_acceso": "2026-12-13"
+ },
+ {
+  "id": "D33",
+  "titulo": "Harvard_University",
+  "parrafo": 4,
+  "texto": "In the early years the College trained many Puritan ministers.[citation needed] (A 1643 publication said the school's purpose was \"to advance learning and perpetuate it to posterity, dreading to leave an illiterate ministry to the churches when our present ministers shall lie in the dust\".) It offered a classic curriculum on the English university model—​​many leaders in the colony had attended the University of Cambridge—​​but conformed Puritanism. It was never affiliated with any particular denomination, but many of its earliest graduates went on to become clergymen in Congregational and Unitarian churches.",
+  "fuente": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+  "version": "SQuAD v2.0 (dev)",
+  "fecha_acceso": "2026-12-13"
+ },
+ {
+  "id": "D34",
+  "titulo": "Harvard_University",
+  "parrafo": 6,
+  "texto": "In 1846, the natural history lectures of Louis Agassiz were acclaimed both in New York and on the campus at Harvard College. Agassiz's approach was distinctly idealist and posited Americans' \"participation in the Divine Nature\" and the possibility of understanding \"intellectual existences\". Agassiz's perspective on science combined observation with intuition and the assumption that a person can grasp the \"divine plan\" in all phenomena. When it came to explaining life-forms, Agassiz resorted to matters of shape based on a presumed archetype for his evidence. This dual view of knowledge was in concert with the teachings of Common Sense Realism derived from Scottish philosophers Thomas Reid and Dugald Stewart, whose works were part of the Harvard curriculum at the time. The popularity of Agassiz's efforts to \"soar with Plato\" probably also derived from other writings to which Harvard students were exposed, including Platonic treatises by Ralph Cudworth, John Norrisand, in a Romantic vein, Samuel Coleridge. The library records at Harvard reveal that the writings of Plato and his early modern and Romantic followers were almost as regularly read during the 19th century as those of the \"official philosophy\" of the more empirical and more deistic Scottish school.",
+  "fuente": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+  "version": "SQuAD v2.0 (dev)",
+  "fecha_acceso": "2026-12-13"
+ },
+ {
+  "id": "D35",
+  "titulo": "Harvard_University",
+  "parrafo": 24,
+  "texto": "Harvard's athletic rivalry with Yale is intense in every sport in which they meet, coming to a climax each fall in the annual football meeting, which dates back to 1875 and is usually called simply \"The Game\". While Harvard's football team is no longer one of the country's best as it often was a century ago during football's early days (it won the Rose Bowl in 1920), both it and Yale have influenced the way the game is played. In 1903, Harvard Stadium introduced a new era into football with the first-ever permanent reinforced concrete stadium of its kind in the country. The stadium's structure actually played a role in the evolution of the college game. Seeking to reduce the alarming number of deaths and serious injuries in the sport, Walter Camp (former captain of the Yale football team), suggested widening the field to open up the game. But the stadium was too narrow to accommodate a wider playing surface. So, other steps had to be taken. Camp would instead support revolutionary new rules for the 1906 season. These included legalizing the forward pass, perhaps the most significant rule change in the sport's history.",
+  "fuente": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+  "version": "SQuAD v2.0 (dev)",
+  "fecha_acceso": "2026-12-13"
+ },
+ {
+  "id": "D36",
+  "titulo": "Harvard_University",
+  "parrafo": 10,
+  "texto": "Harvard's 209-acre (85 ha) main campus is centered on Harvard Yard in Cambridge, about 3 miles (5 km) west-northwest of the State House in downtown Boston, and extends into the surrounding Harvard Square neighborhood. Harvard Yard itself contains the central administrative offices and main libraries of the university, academic buildings including Sever Hall and University Hall, Memorial Church, and the majority of the freshman dormitories. Sophomore, junior, and senior undergraduates live in twelve residential Houses, nine of which are south of Harvard Yard along or near the Charles River. The other three are located in a residential neighborhood half a mile northwest of the Yard at the Quadrangle (commonly referred to as the Quad), which formerly housed Radcliffe College students until Radcliffe merged its residential system with Harvard. Each residential house contains rooms for undergraduates, House masters, and resident tutors, as well as a dining hall and library. The facilities were made possible by a gift from Yale University alumnus Edward Harkness.",
+  "fuente": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+  "version": "SQuAD v2.0 (dev)",
+  "fecha_acceso": "2026-12-13"
+ },
+ {
+  "id": "D37",
+  "titulo": "Harvard_University",
+  "parrafo": 3,
+  "texto": "Harvard was formed in 1636 by vote of the Great and General Court of the Massachusetts Bay Colony. It was initially called \"New College\" or \"the college at New Towne\". In 1638, the college became home for North America's first known printing press, carried by the ship John of London. In 1639, the college was renamed Harvard College after deceased clergyman John Harvard, who was an alumnus of the University of Cambridge. He had left the school £779 and his library of some 400 books. The charter creating the Harvard Corporation was granted in 1650.",
+  "fuente": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+  "version": "SQuAD v2.0 (dev)",
+  "fecha_acceso": "2026-12-13"
+ },
+ {
+  "id": "D38",
+  "titulo": "Harvard_University",
+  "parrafo": 2,
+  "texto": "The University is organized into eleven separate academic units—ten faculties and the Radcliffe Institute for Advanced Study—with campuses throughout the Boston metropolitan area: its 209-acre (85 ha) main campus is centered on Harvard Yard in Cambridge, approximately 3 miles (5 km) northwest of Boston; the business school and athletics facilities, including Harvard Stadium, are located across the Charles River in the Allston neighborhood of Boston and the medical, dental, and public health schools are in the Longwood Medical Area. Harvard's $37.6 billion financial endowment is the largest of any academic institution.",
+  "fuente": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+  "version": "SQuAD v2.0 (dev)",
+  "fecha_acceso": "2026-12-13"
+ },
+ {
+  "id": "D39",
+  "titulo": "Harvard_University",
+  "parrafo": 12,
+  "texto": "Harvard has purchased tracts of land in Allston, a walk across the Charles River from Cambridge, with the intent of major expansion southward. The university now owns approximately fifty percent more land in Allston than in Cambridge. Proposals to connect the Cambridge campus with the new Allston campus include new and enlarged bridges, a shuttle service and/or a tram. Plans also call for sinking part of Storrow Drive (at Harvard's expense) for replacement with park land and pedestrian access to the Charles River, as well as the construction of bike paths, and buildings throughout the Allston campus. The institution asserts that such expansion will benefit not only the school, but surrounding community, pointing to such features as the enhanced transit infrastructure, possible shuttles open to the public, and park space which will also be publicly accessible.",
+  "fuente": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+  "version": "SQuAD v2.0 (dev)",
+  "fecha_acceso": "2026-12-13"
+ },
+ {
+  "id": "D40",
+  "titulo": "Harvard_University",
+  "parrafo": 25,
+  "texto": "Harvard has several athletic facilities, such as the Lavietes Pavilion, a multi-purpose arena and home to the Harvard basketball teams. The Malkin Athletic Center, known as the \"MAC\", serves both as the university's primary recreation facility and as a satellite location for several varsity sports. The five-story building includes two cardio rooms, an Olympic-size swimming pool, a smaller pool for aquaerobics and other activities, a mezzanine, where all types of classes are held, an indoor cycling studio, three weight rooms, and a three-court gym floor to play basketball. The MAC offers personal trainers and specialty classes. It is home to Harvard volleyball, fencing and wrestling. The offices of several of the school's varsity coaches are also in the MAC.",
+  "fuente": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+  "version": "SQuAD v2.0 (dev)",
+  "fecha_acceso": "2026-12-13"
+ }
+]
